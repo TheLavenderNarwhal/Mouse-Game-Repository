@@ -70,7 +70,7 @@ background_color = Color(0.4561051, 0.6960161, 0.78469616, 1)
 background_energy_multiplier = 1.2
 sky = SubResource("Sky_svtcy")
 sky_custom_fov = 113.0
-sky_rotation = Vector3(-2.3684118, 2.0018926, 4.488987)
+sky_rotation = Vector3(0.05235988, -0.6370452, 1.1676253)
 ambient_light_source = 3
 ambient_light_color = Color(0.9158086, 0.31475845, 0.402036, 1)
 ambient_light_sky_contribution = 0.96
@@ -81,28 +81,27 @@ ssr_fade_in = 0.26116502
 glow_enabled = true
 glow_normalized = true
 glow_strength = 0.96
-fog_enabled = true
 fog_mode = 1
-fog_light_color = Color(0.76270443, 0.5399158, 0.09794565, 1)
-fog_light_energy = 3.31
-fog_sun_scatter = 0.45
-fog_density = 0.706
+fog_light_color = Color(0.71375835, 0.47510803, 0.2546689, 1)
+fog_light_energy = 1.06
+fog_sun_scatter = 0.1
+fog_density = 0.6989
 fog_aerial_perspective = 0.541
 fog_sky_affect = 0.215
 fog_height = 431.6
 fog_height_density = -3.967
-fog_depth_curve = 2.0705304
+fog_depth_curve = 1.6245054
 fog_depth_begin = 0.0
-fog_depth_end = 0.0
+fog_depth_end = 115.7
 volumetric_fog_enabled = true
-volumetric_fog_density = 0.01
-volumetric_fog_albedo = Color(0.8834514, 0.9397766, 0.7425653, 1)
-volumetric_fog_emission = Color(0.95966715, 0.45460194, 0.4337751, 1)
-volumetric_fog_emission_energy = 0.5
+volumetric_fog_density = 0.0504
+volumetric_fog_albedo = Color(0.56078005, 0.64320415, 0.5542217, 1)
+volumetric_fog_emission = Color(0.59882087, 0.25816777, 0.17827174, 1)
 volumetric_fog_anisotropy = 0.06
-volumetric_fog_length = 17.45
-volumetric_fog_detail_spread = 0.5
-volumetric_fog_sky_affect = 0.256
+volumetric_fog_length = 334.8
+volumetric_fog_detail_spread = 1.0717735
+volumetric_fog_ambient_inject = 0.73
+volumetric_fog_sky_affect = 0.165
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_53ymn"]
 
@@ -436,7 +435,7 @@ light_volumetric_fog_energy = 2.206
 [node name="Canyon TEXT" parent="." unique_id=1459433752 instance=ExtResource("1_x2hxm")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.64185333, 0)
 
-[node name="StaticBody3D" type="StaticBody3D" parent="Canyon TEXT/Retopo_Plane_001" parent_id_path=PackedInt32Array(1459433752, 32066358) index="0" unique_id=257801504]
+[node name="StaticBody3D" type="StaticBody3D" parent="Canyon TEXT/Retopo_Plane_001" parent_id_path=PackedInt32Array(1459433752, 1605396270) index="0" unique_id=257801504]
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="Canyon TEXT/Retopo_Plane_001/StaticBody3D" unique_id=1880123577]
 shape = SubResource("ConcavePolygonShape3D_3i46s")
@@ -447,12 +446,12 @@ script = ExtResource("3_y5rtj")
 monologue = NodePath("Snake_Monologue")
 snake_trigger = NodePath("Snake_Mono_Trigger")
 
-[node name="StaticBody3D" type="StaticBody3D" parent="Giant Snake_TEXT/Retopo_Skull" parent_id_path=PackedInt32Array(1478634906, 847298670) index="0" unique_id=157209912]
+[node name="StaticBody3D" type="StaticBody3D" parent="Giant Snake_TEXT/Retopo_Skull" parent_id_path=PackedInt32Array(1478634906, 160216866) index="0" unique_id=157209912]
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="Giant Snake_TEXT/Retopo_Skull/StaticBody3D" unique_id=1003618677]
 shape = SubResource("ConcavePolygonShape3D_2exwg")
 
-[node name="StaticBody3D" type="StaticBody3D" parent="Giant Snake_TEXT/Retopo_Vertebrae" parent_id_path=PackedInt32Array(1478634906, 393306130) index="0" unique_id=1510177401]
+[node name="StaticBody3D" type="StaticBody3D" parent="Giant Snake_TEXT/Retopo_Vertebrae" parent_id_path=PackedInt32Array(1478634906, 1633545050) index="0" unique_id=1510177401]
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="Giant Snake_TEXT/Retopo_Vertebrae/StaticBody3D" unique_id=422109908]
 shape = SubResource("ConcavePolygonShape3D_6ug2f")
@@ -564,7 +563,7 @@ monologue1 = NodePath("Rat_Monologue_one")
 monologue2 = NodePath("Rat_monologue_two")
 rat_trigger = NodePath("Rat_mono_trigger")
 
-[node name="Retopo_Rat_HP" parent="rat_boss_reto_w_texture" index="0" unique_id=2074272789]
+[node name="Retopo_Rat_HP" parent="rat_boss_reto_w_texture" index="0" unique_id=362980406]
 transform = Transform3D(0.7640175, -0.64519584, -1.0315041e-08, 0.64519584, 0.7640175, 2.8202384e-08, -1.0315187e-08, -2.8202397e-08, 1, -4.470642, 0.8019142, 25.382225)
 
 [node name="StaticBody3D" type="StaticBody3D" parent="rat_boss_reto_w_texture/Retopo_Rat_HP" index="0" unique_id=1462761641]
@@ -572,7 +571,7 @@ transform = Transform3D(0.7640175, -0.64519584, -1.0315041e-08, 0.64519584, 0.76
 [node name="CollisionShape3D" type="CollisionShape3D" parent="rat_boss_reto_w_texture/Retopo_Rat_HP/StaticBody3D" unique_id=551135220]
 shape = SubResource("ConcavePolygonShape3D_0itrf")
 
-[node name="Retopo_Rat_HP_001" parent="rat_boss_reto_w_texture" index="1" unique_id=1360454833]
+[node name="Retopo_Rat_HP_001" parent="rat_boss_reto_w_texture" index="1" unique_id=1835125170]
 transform = Transform3D(0.9691094, 1.7003467, 0.41188407, -1.7164142, 1.0152138, -0.15252477, -0.33874768, -0.2795753, 1.9511764, 1.5153694, -2.238603, -1.3855271)
 
 [node name="StaticBody3D" type="StaticBody3D" parent="rat_boss_reto_w_texture/Retopo_Rat_HP_001" index="0" unique_id=1902642216]
@@ -772,7 +771,7 @@ script = ExtResource("14_k348x")
 monologue = NodePath("Cat_monologue")
 cat_trigger = NodePath("cat_mono_trigger")
 
-[node name="Retopo_back feet" parent="Cat Unwrap TEXT" index="0" unique_id=894507288]
+[node name="Retopo_back feet" parent="Cat Unwrap TEXT" index="0" unique_id=1629665222]
 transform = Transform3D(0.9999997, 0, -2.9802322e-08, 0, 0.9999996, 0, 2.9802322e-08, 0, 0.9999997, 1.5001736, -0.35886312, 7.303274)
 
 [node name="StaticBody3D" type="StaticBody3D" parent="Cat Unwrap TEXT/Retopo_back feet" index="0" unique_id=637832268]
@@ -780,7 +779,7 @@ transform = Transform3D(0.9999997, 0, -2.9802322e-08, 0, 0.9999996, 0, 2.9802322
 [node name="CollisionShape3D" type="CollisionShape3D" parent="Cat Unwrap TEXT/Retopo_back feet/StaticBody3D" unique_id=1166753668]
 shape = SubResource("ConcavePolygonShape3D_oqbdu")
 
-[node name="Retopo_back feet_005" parent="Cat Unwrap TEXT" index="1" unique_id=1877030616]
+[node name="Retopo_back feet_005" parent="Cat Unwrap TEXT" index="1" unique_id=1350493126]
 transform = Transform3D(0.9999997, 0, -2.9802322e-08, 0, 0.9999996, 0, 2.9802322e-08, 0, 0.9999997, 1.5001736, -0.35886312, 7.303274)
 
 [node name="StaticBody3D" type="StaticBody3D" parent="Cat Unwrap TEXT/Retopo_back feet_005" index="0" unique_id=1844154232]
@@ -788,7 +787,7 @@ transform = Transform3D(0.9999997, 0, -2.9802322e-08, 0, 0.9999996, 0, 2.9802322
 [node name="CollisionShape3D" type="CollisionShape3D" parent="Cat Unwrap TEXT/Retopo_back feet_005/StaticBody3D" unique_id=1388066836]
 shape = SubResource("ConcavePolygonShape3D_fusum")
 
-[node name="Retopo_back legs" parent="Cat Unwrap TEXT" index="2" unique_id=1679794249]
+[node name="Retopo_back legs" parent="Cat Unwrap TEXT" index="2" unique_id=1364283005]
 transform = Transform3D(0.9982768, -0.05818875, 0.0073880106, 0.05818872, 0.96657383, -0.24968995, 0.007388085, 0.24968997, 0.968297, 1.4508691, 1.0810459, 2.6224623)
 
 [node name="StaticBody3D" type="StaticBody3D" parent="Cat Unwrap TEXT/Retopo_back legs" index="0" unique_id=1274426430]
@@ -796,7 +795,7 @@ transform = Transform3D(0.9982768, -0.05818875, 0.0073880106, 0.05818872, 0.9665
 [node name="CollisionShape3D" type="CollisionShape3D" parent="Cat Unwrap TEXT/Retopo_back legs/StaticBody3D" unique_id=1732068292]
 shape = SubResource("ConcavePolygonShape3D_bsyld")
 
-[node name="Retopo_back legs_001" parent="Cat Unwrap TEXT" index="3" unique_id=41595087]
+[node name="Retopo_back legs_001" parent="Cat Unwrap TEXT" index="3" unique_id=1601730380]
 transform = Transform3D(0.99520165, 0.095650755, 0.020588264, -0.095650695, 0.9068558, 0.41044068, 0.020588443, -0.4104408, 0.9116542, 1.1910968, -3.466033, 3.571972)
 
 [node name="StaticBody3D" type="StaticBody3D" parent="Cat Unwrap TEXT/Retopo_back legs_001" index="0" unique_id=1112846613]
@@ -804,7 +803,7 @@ transform = Transform3D(0.99520165, 0.095650755, 0.020588264, -0.095650695, 0.90
 [node name="CollisionShape3D" type="CollisionShape3D" parent="Cat Unwrap TEXT/Retopo_back legs_001/StaticBody3D" unique_id=169470358]
 shape = SubResource("ConcavePolygonShape3D_2aoq0")
 
-[node name="Retopo_back legs_002" parent="Cat Unwrap TEXT" index="4" unique_id=1090301746]
+[node name="Retopo_back legs_002" parent="Cat Unwrap TEXT" index="4" unique_id=617483718]
 transform = Transform3D(0.9956943, -0.09083043, 0.01847282, 0.09083042, 0.91642594, -0.38975662, 0.01847285, 0.38975656, 0.9207314, 1.6646175, 0.90674216, 1.9839735)
 
 [node name="StaticBody3D" type="StaticBody3D" parent="Cat Unwrap TEXT/Retopo_back legs_002" index="0" unique_id=752908821]
@@ -812,7 +811,7 @@ transform = Transform3D(0.9956943, -0.09083043, 0.01847282, 0.09083042, 0.916425
 [node name="CollisionShape3D" type="CollisionShape3D" parent="Cat Unwrap TEXT/Retopo_back legs_002/StaticBody3D" unique_id=1757312892]
 shape = SubResource("ConcavePolygonShape3D_b63ae")
 
-[node name="Retopo_back legs_003" parent="Cat Unwrap TEXT" index="5" unique_id=987831611]
+[node name="Retopo_back legs_003" parent="Cat Unwrap TEXT" index="5" unique_id=1924836888]
 transform = Transform3D(0.9982768, -0.05818875, 0.0073880106, 0.05818872, 0.96657383, -0.24968995, 0.007388085, 0.24968997, 0.968297, 1.4508691, 1.0810459, 2.6224623)
 
 [node name="StaticBody3D" type="StaticBody3D" parent="Cat Unwrap TEXT/Retopo_back legs_003" index="0" unique_id=30966993]
@@ -820,7 +819,7 @@ transform = Transform3D(0.9982768, -0.05818875, 0.0073880106, 0.05818872, 0.9665
 [node name="CollisionShape3D" type="CollisionShape3D" parent="Cat Unwrap TEXT/Retopo_back legs_003/StaticBody3D" unique_id=48683026]
 shape = SubResource("ConcavePolygonShape3D_sgs4m")
 
-[node name="Retopo_back legs_004" parent="Cat Unwrap TEXT" index="6" unique_id=1613588942]
+[node name="Retopo_back legs_004" parent="Cat Unwrap TEXT" index="6" unique_id=154951295]
 transform = Transform3D(0.99520165, 0.095650755, 0.020588264, -0.095650695, 0.9068558, 0.41044068, 0.020588443, -0.4104408, 0.9116542, 1.1910968, -3.466033, 3.571972)
 
 [node name="StaticBody3D" type="StaticBody3D" parent="Cat Unwrap TEXT/Retopo_back legs_004" index="0" unique_id=1683435238]
@@ -828,7 +827,7 @@ transform = Transform3D(0.99520165, 0.095650755, 0.020588264, -0.095650695, 0.90
 [node name="CollisionShape3D" type="CollisionShape3D" parent="Cat Unwrap TEXT/Retopo_back legs_004/StaticBody3D" unique_id=1826022552]
 shape = SubResource("ConcavePolygonShape3D_yw3c7")
 
-[node name="Retopo_back legs_005" parent="Cat Unwrap TEXT" index="7" unique_id=2109067183]
+[node name="Retopo_back legs_005" parent="Cat Unwrap TEXT" index="7" unique_id=315886437]
 transform = Transform3D(0.9956943, -0.09083043, 0.01847282, 0.09083042, 0.91642594, -0.38975662, 0.01847285, 0.38975656, 0.9207314, 1.6646175, 0.90674216, 1.9839735)
 
 [node name="StaticBody3D" type="StaticBody3D" parent="Cat Unwrap TEXT/Retopo_back legs_005" index="0" unique_id=1237600087]
@@ -836,7 +835,7 @@ transform = Transform3D(0.9956943, -0.09083043, 0.01847282, 0.09083042, 0.916425
 [node name="CollisionShape3D" type="CollisionShape3D" parent="Cat Unwrap TEXT/Retopo_back legs_005/StaticBody3D" unique_id=2004661875]
 shape = SubResource("ConcavePolygonShape3D_hjq53")
 
-[node name="Retopo_front feet" parent="Cat Unwrap TEXT" index="8" unique_id=1285417441]
+[node name="Retopo_front feet" parent="Cat Unwrap TEXT" index="8" unique_id=878102297]
 transform = Transform3D(0.99999934, 0, -2.9802322e-08, 0, 0.999999, 0, 2.9802322e-08, 0, 0.99999934, 1.6410346, -0.33555013, 1.291956)
 
 [node name="StaticBody3D" type="StaticBody3D" parent="Cat Unwrap TEXT/Retopo_front feet" index="0" unique_id=188414077]
@@ -844,7 +843,7 @@ transform = Transform3D(0.99999934, 0, -2.9802322e-08, 0, 0.999999, 0, 2.9802322
 [node name="CollisionShape3D" type="CollisionShape3D" parent="Cat Unwrap TEXT/Retopo_front feet/StaticBody3D" unique_id=479720026]
 shape = SubResource("ConcavePolygonShape3D_3634q")
 
-[node name="Retopo_front feet_001" parent="Cat Unwrap TEXT" index="9" unique_id=960019259]
+[node name="Retopo_front feet_001" parent="Cat Unwrap TEXT" index="9" unique_id=705363520]
 transform = Transform3D(0.99999934, 0, -2.9802322e-08, 0, 0.999999, 0, 2.9802322e-08, 0, 0.99999934, 1.6410346, -0.33555013, 1.291956)
 
 [node name="StaticBody3D" type="StaticBody3D" parent="Cat Unwrap TEXT/Retopo_front feet_001" index="0" unique_id=683677076]
@@ -852,7 +851,7 @@ transform = Transform3D(0.99999934, 0, -2.9802322e-08, 0, 0.999999, 0, 2.9802322
 [node name="CollisionShape3D" type="CollisionShape3D" parent="Cat Unwrap TEXT/Retopo_front feet_001/StaticBody3D" unique_id=1315906228]
 shape = SubResource("ConcavePolygonShape3D_kb3wo")
 
-[node name="Retopo_front legs" parent="Cat Unwrap TEXT" index="10" unique_id=1613975199]
+[node name="Retopo_front legs" parent="Cat Unwrap TEXT" index="10" unique_id=1386912761]
 transform = Transform3D(0.99999934, 0, -2.9802322e-08, 0, 0.999999, 0, 2.9802322e-08, 0, 0.99999934, 1.6452456, -2.398603, 1.2040749)
 
 [node name="StaticBody3D" type="StaticBody3D" parent="Cat Unwrap TEXT/Retopo_front legs" index="0" unique_id=731469576]
@@ -860,7 +859,7 @@ transform = Transform3D(0.99999934, 0, -2.9802322e-08, 0, 0.999999, 0, 2.9802322
 [node name="CollisionShape3D" type="CollisionShape3D" parent="Cat Unwrap TEXT/Retopo_front legs/StaticBody3D" unique_id=1114615147]
 shape = SubResource("ConcavePolygonShape3D_1cgfx")
 
-[node name="Retopo_front legs_001" parent="Cat Unwrap TEXT" index="11" unique_id=1687765692]
+[node name="Retopo_front legs_001" parent="Cat Unwrap TEXT" index="11" unique_id=1439337751]
 transform = Transform3D(0.99889964, 0.04664505, 0.004718423, -0.046645004, 0.97865176, 0.20015544, 0.0047186017, -0.20015554, 0.9797518, 1.4448223, -2.5580692, 2.029786)
 
 [node name="StaticBody3D" type="StaticBody3D" parent="Cat Unwrap TEXT/Retopo_front legs_001" index="0" unique_id=1378574946]
@@ -868,7 +867,7 @@ transform = Transform3D(0.99889964, 0.04664505, 0.004718423, -0.046645004, 0.978
 [node name="CollisionShape3D" type="CollisionShape3D" parent="Cat Unwrap TEXT/Retopo_front legs_001/StaticBody3D" unique_id=1486803504]
 shape = SubResource("ConcavePolygonShape3D_e66dh")
 
-[node name="Retopo_front legs_002" parent="Cat Unwrap TEXT" index="12" unique_id=801432857]
+[node name="Retopo_front legs_002" parent="Cat Unwrap TEXT" index="12" unique_id=1900029023]
 transform = Transform3D(0.98344797, -0.16668612, 0.07102117, 0.16668579, 0.6786926, -0.7152547, 0.07102141, 0.7152559, 0.69524467, 1.4985809, 0.44844586, 1.5631132)
 
 [node name="StaticBody3D" type="StaticBody3D" parent="Cat Unwrap TEXT/Retopo_front legs_002" index="0" unique_id=1420025561]
@@ -876,7 +875,7 @@ transform = Transform3D(0.98344797, -0.16668612, 0.07102117, 0.16668579, 0.67869
 [node name="CollisionShape3D" type="CollisionShape3D" parent="Cat Unwrap TEXT/Retopo_front legs_002/StaticBody3D" unique_id=290795702]
 shape = SubResource("ConcavePolygonShape3D_v84r5")
 
-[node name="Retopo_front legs_003" parent="Cat Unwrap TEXT" index="13" unique_id=314765568]
+[node name="Retopo_front legs_003" parent="Cat Unwrap TEXT" index="13" unique_id=401014487]
 transform = Transform3D(0.99999934, 0, -2.9802322e-08, 0, 0.999999, 0, 2.9802322e-08, 0, 0.99999934, 1.6452456, -2.398603, 1.2040749)
 
 [node name="StaticBody3D" type="StaticBody3D" parent="Cat Unwrap TEXT/Retopo_front legs_003" index="0" unique_id=1677292942]
@@ -884,7 +883,7 @@ transform = Transform3D(0.99999934, 0, -2.9802322e-08, 0, 0.999999, 0, 2.9802322
 [node name="CollisionShape3D" type="CollisionShape3D" parent="Cat Unwrap TEXT/Retopo_front legs_003/StaticBody3D" unique_id=1699169491]
 shape = SubResource("ConcavePolygonShape3D_87665")
 
-[node name="Retopo_front legs_004" parent="Cat Unwrap TEXT" index="14" unique_id=1499300089]
+[node name="Retopo_front legs_004" parent="Cat Unwrap TEXT" index="14" unique_id=1141202910]
 transform = Transform3D(0.99889964, 0.04664505, 0.004718423, -0.046645004, 0.97865176, 0.20015544, 0.0047186017, -0.20015554, 0.9797518, 1.4448223, -2.5580692, 2.029786)
 
 [node name="StaticBody3D" type="StaticBody3D" parent="Cat Unwrap TEXT/Retopo_front legs_004" index="0" unique_id=1625022222]
@@ -892,7 +891,7 @@ transform = Transform3D(0.99889964, 0.04664505, 0.004718423, -0.046645004, 0.978
 [node name="CollisionShape3D" type="CollisionShape3D" parent="Cat Unwrap TEXT/Retopo_front legs_004/StaticBody3D" unique_id=309020644]
 shape = SubResource("ConcavePolygonShape3D_t6djd")
 
-[node name="Retopo_front legs_005" parent="Cat Unwrap TEXT" index="15" unique_id=342469984]
+[node name="Retopo_front legs_005" parent="Cat Unwrap TEXT" index="15" unique_id=1777163522]
 transform = Transform3D(0.98344773, -0.16668612, 0.07102117, 0.16668576, 0.67869234, -0.7152545, 0.07102138, 0.7152559, 0.69524467, 1.563067, 0.15789717, 1.2864027)
 
 [node name="StaticBody3D" type="StaticBody3D" parent="Cat Unwrap TEXT/Retopo_front legs_005" index="0" unique_id=27879391]
@@ -900,7 +899,7 @@ transform = Transform3D(0.98344773, -0.16668612, 0.07102117, 0.16668576, 0.67869
 [node name="CollisionShape3D" type="CollisionShape3D" parent="Cat Unwrap TEXT/Retopo_front legs_005/StaticBody3D" unique_id=518035598]
 shape = SubResource("ConcavePolygonShape3D_auckk")
 
-[node name="Retopo_head_001" parent="Cat Unwrap TEXT" index="16" unique_id=949391856]
+[node name="Retopo_head_001" parent="Cat Unwrap TEXT" index="16" unique_id=895676147]
 transform = Transform3D(0.9914122, 0.12547137, 0.036848456, -0.12547137, 0.8332939, 0.5384022, 0.03684847, -0.53840214, 0.8418814, 0.88798213, -2.4240339, 3.7464004)
 
 [node name="StaticBody3D" type="StaticBody3D" parent="Cat Unwrap TEXT/Retopo_head_001" index="0" unique_id=920426691]
@@ -908,7 +907,7 @@ transform = Transform3D(0.9914122, 0.12547137, 0.036848456, -0.12547137, 0.83329
 [node name="CollisionShape3D" type="CollisionShape3D" parent="Cat Unwrap TEXT/Retopo_head_001/StaticBody3D" unique_id=1812275172]
 shape = SubResource("ConcavePolygonShape3D_niel7")
 
-[node name="Retopo_ribs 1" parent="Cat Unwrap TEXT" index="17" unique_id=1655736707]
+[node name="Retopo_ribs 1" parent="Cat Unwrap TEXT" index="17" unique_id=1003151490]
 transform = Transform3D(1.203784, 0, 0, 0, 0.9813702, 0, 5.9604645e-08, 0, 1.0040603, 1.692461, -2.7556078, 1.4559221)
 
 [node name="StaticBody3D" type="StaticBody3D" parent="Cat Unwrap TEXT/Retopo_ribs 1" index="0" unique_id=1092544899]
@@ -916,7 +915,7 @@ transform = Transform3D(1.203784, 0, 0, 0, 0.9813702, 0, 5.9604645e-08, 0, 1.004
 [node name="CollisionShape3D" type="CollisionShape3D" parent="Cat Unwrap TEXT/Retopo_ribs 1/StaticBody3D" unique_id=1341319155]
 shape = SubResource("ConcavePolygonShape3D_uageq")
 
-[node name="Retopo_ribs 2" parent="Cat Unwrap TEXT" index="18" unique_id=1797799320]
+[node name="Retopo_ribs 2" parent="Cat Unwrap TEXT" index="18" unique_id=1463980822]
 transform = Transform3D(0.9999993, 0, -1.3411045e-07, 0, 0.9999986, 0, 4.4703484e-08, 0, 1.0113512, 1.692461, -2.7556078, 1.4559221)
 
 [node name="StaticBody3D" type="StaticBody3D" parent="Cat Unwrap TEXT/Retopo_ribs 2" index="0" unique_id=1963463780]
@@ -924,7 +923,7 @@ transform = Transform3D(0.9999993, 0, -1.3411045e-07, 0, 0.9999986, 0, 4.4703484
 [node name="CollisionShape3D" type="CollisionShape3D" parent="Cat Unwrap TEXT/Retopo_ribs 2/StaticBody3D" unique_id=1366499157]
 shape = SubResource("ConcavePolygonShape3D_1e1kv")
 
-[node name="Retopo_ribs 3" parent="Cat Unwrap TEXT" index="19" unique_id=957065574]
+[node name="Retopo_ribs 3" parent="Cat Unwrap TEXT" index="19" unique_id=1027109857]
 transform = Transform3D(0.9999993, 0, -4.4703484e-08, 0, 0.9999986, 0, 4.4703484e-08, 0, 0.9999993, 1.692461, -2.7556078, 1.4559221)
 
 [node name="StaticBody3D" type="StaticBody3D" parent="Cat Unwrap TEXT/Retopo_ribs 3" index="0" unique_id=891433584]
@@ -932,7 +931,7 @@ transform = Transform3D(0.9999993, 0, -4.4703484e-08, 0, 0.9999986, 0, 4.4703484
 [node name="CollisionShape3D" type="CollisionShape3D" parent="Cat Unwrap TEXT/Retopo_ribs 3/StaticBody3D" unique_id=1946077104]
 shape = SubResource("ConcavePolygonShape3D_rfgc2")
 
-[node name="Retopo_ribs 4" parent="Cat Unwrap TEXT" index="20" unique_id=857268372]
+[node name="Retopo_ribs 4" parent="Cat Unwrap TEXT" index="20" unique_id=1659225408]
 transform = Transform3D(0.9999993, 0, -4.4703484e-08, 0, 0.9999986, 0, 4.4703484e-08, 0, 0.9999993, 1.692461, -2.7556078, 1.4559221)
 
 [node name="StaticBody3D" type="StaticBody3D" parent="Cat Unwrap TEXT/Retopo_ribs 4" index="0" unique_id=1469863443]
@@ -940,7 +939,7 @@ transform = Transform3D(0.9999993, 0, -4.4703484e-08, 0, 0.9999986, 0, 4.4703484
 [node name="CollisionShape3D" type="CollisionShape3D" parent="Cat Unwrap TEXT/Retopo_ribs 4/StaticBody3D" unique_id=1945140503]
 shape = SubResource("ConcavePolygonShape3D_k4s66")
 
-[node name="Retopo_ribs 5" parent="Cat Unwrap TEXT" index="21" unique_id=35054825]
+[node name="Retopo_ribs 5" parent="Cat Unwrap TEXT" index="21" unique_id=2072945775]
 transform = Transform3D(0.9999993, 0, -4.4703484e-08, 0, 0.9999986, 0, 4.4703484e-08, 0, 0.9999993, 1.692461, -2.7556078, 1.4559221)
 
 [node name="StaticBody3D" type="StaticBody3D" parent="Cat Unwrap TEXT/Retopo_ribs 5" index="0" unique_id=850307425]
@@ -948,7 +947,7 @@ transform = Transform3D(0.9999993, 0, -4.4703484e-08, 0, 0.9999986, 0, 4.4703484
 [node name="CollisionShape3D" type="CollisionShape3D" parent="Cat Unwrap TEXT/Retopo_ribs 5/StaticBody3D" unique_id=974886858]
 shape = SubResource("ConcavePolygonShape3D_r1hbq")
 
-[node name="Retopo_spine" parent="Cat Unwrap TEXT" index="22" unique_id=1878598543]
+[node name="Retopo_spine" parent="Cat Unwrap TEXT" index="22" unique_id=1147271404]
 transform = Transform3D(0.9999997, 0, -2.9802322e-08, 0, 0.9999996, 0, 2.9802322e-08, 0, 0.9999997, 1.576839, -2.6982286, 1.4267035)
 
 [node name="StaticBody3D" type="StaticBody3D" parent="Cat Unwrap TEXT/Retopo_spine" index="0" unique_id=1276738030]
@@ -956,7 +955,7 @@ transform = Transform3D(0.9999997, 0, -2.9802322e-08, 0, 0.9999996, 0, 2.9802322
 [node name="CollisionShape3D" type="CollisionShape3D" parent="Cat Unwrap TEXT/Retopo_spine/StaticBody3D" unique_id=509342729]
 shape = SubResource("ConcavePolygonShape3D_h5htp")
 
-[node name="StaticBody3D" type="StaticBody3D" parent="Cat Unwrap TEXT/Retopo_tail" parent_id_path=PackedInt32Array(1916181240, 1287730005) index="0" unique_id=154146793]
+[node name="StaticBody3D" type="StaticBody3D" parent="Cat Unwrap TEXT/Retopo_tail" parent_id_path=PackedInt32Array(1916181240, 1476154013) index="0" unique_id=154146793]
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="Cat Unwrap TEXT/Retopo_tail/StaticBody3D" unique_id=294051777]
 shape = SubResource("ConcavePolygonShape3D_4n2no")
@@ -978,7 +977,7 @@ script = ExtResource("15_1ngbj")
 monologue = NodePath("Bird_Monologue")
 bird_trigger = NodePath("Bird_Mono_Trigger")
 
-[node name="Retopo_Head_002" parent="Bird_Boss_TEXT" index="0" unique_id=621228427]
+[node name="Retopo_Head_002" parent="Bird_Boss_TEXT" index="0" unique_id=1067274213]
 transform = Transform3D(-0.09022655, 7.976, 0.1330276, -0.44077703, -0.34909543, -0.2265166, -0.20878395, -2.7098532, 0.42072538, -0.83724594, -7.0549526, -2.1710892)
 
 [node name="StaticBody3D" type="StaticBody3D" parent="Bird_Boss_TEXT/Retopo_Head_002" index="0" unique_id=369245788]
@@ -986,17 +985,17 @@ transform = Transform3D(-0.09022655, 7.976, 0.1330276, -0.44077703, -0.34909543,
 [node name="CollisionShape3D" type="CollisionShape3D" parent="Bird_Boss_TEXT/Retopo_Head_002/StaticBody3D" unique_id=200157391]
 shape = SubResource("ConcavePolygonShape3D_2ldnt")
 
-[node name="StaticBody3D" type="StaticBody3D" parent="Bird_Boss_TEXT/Retopo_Left_Rib_1" parent_id_path=PackedInt32Array(1546241203, 764474965) index="0" unique_id=1631451377]
+[node name="StaticBody3D" type="StaticBody3D" parent="Bird_Boss_TEXT/Retopo_Left_Rib_1" parent_id_path=PackedInt32Array(1546241203, 1197403436) index="0" unique_id=1631451377]
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="Bird_Boss_TEXT/Retopo_Left_Rib_1/StaticBody3D" unique_id=1500879629]
 shape = SubResource("ConcavePolygonShape3D_a02bg")
 
-[node name="StaticBody3D" type="StaticBody3D" parent="Bird_Boss_TEXT/Retopo_Left_Rib_2" parent_id_path=PackedInt32Array(1546241203, 1746525782) index="0" unique_id=1555600097]
+[node name="StaticBody3D" type="StaticBody3D" parent="Bird_Boss_TEXT/Retopo_Left_Rib_2" parent_id_path=PackedInt32Array(1546241203, 36555433) index="0" unique_id=1555600097]
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="Bird_Boss_TEXT/Retopo_Left_Rib_2/StaticBody3D" unique_id=732283434]
 shape = SubResource("ConcavePolygonShape3D_vqpsr")
 
-[node name="Retopo_Left_Wing_Bicep" parent="Bird_Boss_TEXT" index="3" unique_id=418092494]
+[node name="Retopo_Left_Wing_Bicep" parent="Bird_Boss_TEXT" index="3" unique_id=929762445]
 transform = Transform3D(-0.23523307, 4.435639, 0.05879162, -0.11439872, -2.8646576, 0.29242027, 0.24219275, 2.9550703, 0.19522578, -0.72774124, 1.4870529, -1.1957426)
 
 [node name="StaticBody3D" type="StaticBody3D" parent="Bird_Boss_TEXT/Retopo_Left_Wing_Bicep" index="0" unique_id=1468045528]
@@ -1004,7 +1003,7 @@ transform = Transform3D(-0.23523307, 4.435639, 0.05879162, -0.11439872, -2.86465
 [node name="CollisionShape3D" type="CollisionShape3D" parent="Bird_Boss_TEXT/Retopo_Left_Wing_Bicep/StaticBody3D" unique_id=827085542]
 shape = SubResource("ConcavePolygonShape3D_feckk")
 
-[node name="Retopo_Left_wing_Forearm" parent="Bird_Boss_TEXT" index="4" unique_id=1188104355]
+[node name="Retopo_Left_wing_Forearm" parent="Bird_Boss_TEXT" index="4" unique_id=1592845194]
 transform = Transform3D(0.058305647, 5.8169107, -0.078989975, -0.21875073, 1.6640322, 0.2638492, 0.27536798, 0.09024048, 0.22632557, -1.3797531, -12.880444, 7.7837543)
 
 [node name="StaticBody3D" type="StaticBody3D" parent="Bird_Boss_TEXT/Retopo_Left_wing_Forearm" index="0" unique_id=541065457]
@@ -1012,7 +1011,7 @@ transform = Transform3D(0.058305647, 5.8169107, -0.078989975, -0.21875073, 1.664
 [node name="CollisionShape3D" type="CollisionShape3D" parent="Bird_Boss_TEXT/Retopo_Left_wing_Forearm/StaticBody3D" unique_id=557653791]
 shape = SubResource("ConcavePolygonShape3D_bvk6x")
 
-[node name="Retopo_Left_Wing_Tip" parent="Bird_Boss_TEXT" index="5" unique_id=183292542]
+[node name="Retopo_Left_Wing_Tip" parent="Bird_Boss_TEXT" index="5" unique_id=1034396251]
 transform = Transform3D(-0.2972921, 0.3710196, -0.19549578, -0.19586405, -1.3858598e-06, 0.29785267, 0.018263116, 6.0395308, 0.0120097175, 18.87659, -4.1250343, -29.382607)
 
 [node name="StaticBody3D" type="StaticBody3D" parent="Bird_Boss_TEXT/Retopo_Left_Wing_Tip" index="0" unique_id=835762142]
@@ -1020,27 +1019,27 @@ transform = Transform3D(-0.2972921, 0.3710196, -0.19549578, -0.19586405, -1.3858
 [node name="CollisionShape3D" type="CollisionShape3D" parent="Bird_Boss_TEXT/Retopo_Left_Wing_Tip/StaticBody3D" unique_id=1073640630]
 shape = SubResource("ConcavePolygonShape3D_w8s6m")
 
-[node name="StaticBody3D" type="StaticBody3D" parent="Bird_Boss_TEXT/Retopo_Ribs_3" parent_id_path=PackedInt32Array(1546241203, 1843527126) index="0" unique_id=12558628]
+[node name="StaticBody3D" type="StaticBody3D" parent="Bird_Boss_TEXT/Retopo_Ribs_3" parent_id_path=PackedInt32Array(1546241203, 1674169941) index="0" unique_id=12558628]
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="Bird_Boss_TEXT/Retopo_Ribs_3/StaticBody3D" unique_id=333056438]
 shape = SubResource("ConcavePolygonShape3D_0dttt")
 
-[node name="StaticBody3D" type="StaticBody3D" parent="Bird_Boss_TEXT/Retopo_Ribs_4" parent_id_path=PackedInt32Array(1546241203, 29432555) index="0" unique_id=524953089]
+[node name="StaticBody3D" type="StaticBody3D" parent="Bird_Boss_TEXT/Retopo_Ribs_4" parent_id_path=PackedInt32Array(1546241203, 1991100240) index="0" unique_id=524953089]
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="Bird_Boss_TEXT/Retopo_Ribs_4/StaticBody3D" unique_id=1724753203]
 shape = SubResource("ConcavePolygonShape3D_l084b")
 
-[node name="StaticBody3D" type="StaticBody3D" parent="Bird_Boss_TEXT/Retopo_Right_Rib_1" parent_id_path=PackedInt32Array(1546241203, 983725387) index="0" unique_id=1761618485]
+[node name="StaticBody3D" type="StaticBody3D" parent="Bird_Boss_TEXT/Retopo_Right_Rib_1" parent_id_path=PackedInt32Array(1546241203, 1093998768) index="0" unique_id=1761618485]
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="Bird_Boss_TEXT/Retopo_Right_Rib_1/StaticBody3D" unique_id=2672415]
 shape = SubResource("ConcavePolygonShape3D_6hrga")
 
-[node name="StaticBody3D" type="StaticBody3D" parent="Bird_Boss_TEXT/Retopo_Right_rib_2" parent_id_path=PackedInt32Array(1546241203, 263862470) index="0" unique_id=1733802196]
+[node name="StaticBody3D" type="StaticBody3D" parent="Bird_Boss_TEXT/Retopo_Right_rib_2" parent_id_path=PackedInt32Array(1546241203, 1960008111) index="0" unique_id=1733802196]
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="Bird_Boss_TEXT/Retopo_Right_rib_2/StaticBody3D" unique_id=1789912397]
 shape = SubResource("ConcavePolygonShape3D_2fp4a")
 
-[node name="Retopo_Right_Wing_Bicep" parent="Bird_Boss_TEXT" index="10" unique_id=1045544158]
+[node name="Retopo_Right_Wing_Bicep" parent="Bird_Boss_TEXT" index="10" unique_id=1742604538]
 transform = Transform3D(0.31120574, 2.174828, -0.11753101, -0.13074103, 5.6235285, 0.014986635, 0.11461591, 0.5095887, 0.33621597, 0.35626602, 0, 0.9238453)
 
 [node name="StaticBody3D" type="StaticBody3D" parent="Bird_Boss_TEXT/Retopo_Right_Wing_Bicep" index="0" unique_id=1278808176]
@@ -1048,7 +1047,7 @@ transform = Transform3D(0.31120574, 2.174828, -0.11753101, -0.13074103, 5.623528
 [node name="CollisionShape3D" type="CollisionShape3D" parent="Bird_Boss_TEXT/Retopo_Right_Wing_Bicep/StaticBody3D" unique_id=927774209]
 shape = SubResource("ConcavePolygonShape3D_vvjwx")
 
-[node name="Retopo_Right_Wing_Forearm" parent="Bird_Boss_TEXT" index="11" unique_id=939986576]
+[node name="Retopo_Right_Wing_Forearm" parent="Bird_Boss_TEXT" index="11" unique_id=1060851084]
 transform = Transform3D(0.34585837, 1.461227, -0.007076204, -0.0863613, 5.859136, -0.021666544, 0.0016196445, 0.3859074, 0.3557523, -0.60712814, 0.7342644, -1.5743914)
 
 [node name="StaticBody3D" type="StaticBody3D" parent="Bird_Boss_TEXT/Retopo_Right_Wing_Forearm" index="0" unique_id=683608367]
@@ -1056,7 +1055,7 @@ transform = Transform3D(0.34585837, 1.461227, -0.007076204, -0.0863613, 5.859136
 [node name="CollisionShape3D" type="CollisionShape3D" parent="Bird_Boss_TEXT/Retopo_Right_Wing_Forearm/StaticBody3D" unique_id=1640309075]
 shape = SubResource("ConcavePolygonShape3D_2fgt5")
 
-[node name="Retopo_Right_Wing_Tip" parent="Bird_Boss_TEXT" index="12" unique_id=1275023512]
+[node name="Retopo_Right_Wing_Tip" parent="Bird_Boss_TEXT" index="12" unique_id=250983178]
 transform = Transform3D(0.06446208, 4.8404126, 0.20397004, -0.287962, 2.7390647, -0.13459864, -0.20000285, -2.3835883, 0.25953466, 15.23502, -18.241146, -19.629185)
 
 [node name="StaticBody3D" type="StaticBody3D" parent="Bird_Boss_TEXT/Retopo_Right_Wing_Tip" index="0" unique_id=1577292721]
@@ -1064,17 +1063,17 @@ transform = Transform3D(0.06446208, 4.8404126, 0.20397004, -0.287962, 2.7390647,
 [node name="CollisionShape3D" type="CollisionShape3D" parent="Bird_Boss_TEXT/Retopo_Right_Wing_Tip/StaticBody3D" unique_id=1043949327]
 shape = SubResource("ConcavePolygonShape3D_qjbus")
 
-[node name="StaticBody3D" type="StaticBody3D" parent="Bird_Boss_TEXT/Retopo_Shoulder_Blade_Left" parent_id_path=PackedInt32Array(1546241203, 68764356) index="0" unique_id=417413441]
+[node name="StaticBody3D" type="StaticBody3D" parent="Bird_Boss_TEXT/Retopo_Shoulder_Blade_Left" parent_id_path=PackedInt32Array(1546241203, 458926721) index="0" unique_id=417413441]
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="Bird_Boss_TEXT/Retopo_Shoulder_Blade_Left/StaticBody3D" unique_id=2015769207]
 shape = SubResource("ConcavePolygonShape3D_elqml")
 
-[node name="StaticBody3D" type="StaticBody3D" parent="Bird_Boss_TEXT/Retopo_Shoulder_Blade_Right" parent_id_path=PackedInt32Array(1546241203, 1356877721) index="0" unique_id=1427926603]
+[node name="StaticBody3D" type="StaticBody3D" parent="Bird_Boss_TEXT/Retopo_Shoulder_Blade_Right" parent_id_path=PackedInt32Array(1546241203, 452173645) index="0" unique_id=1427926603]
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="Bird_Boss_TEXT/Retopo_Shoulder_Blade_Right/StaticBody3D" unique_id=577448210]
 shape = SubResource("ConcavePolygonShape3D_ee3jj")
 
-[node name="Retopo_Spine" parent="Bird_Boss_TEXT" index="15" unique_id=1236220908]
+[node name="Retopo_Spine" parent="Bird_Boss_TEXT" index="15" unique_id=240811885]
 transform = Transform3D(0.97909296, 0.19605406, -0.05421391, -0.19605406, 0.83850914, -0.5083943, -0.05421394, 0.50839436, 0.85941577, 0, -3.7867088, -3.5652285)
 
 [node name="StaticBody3D" type="StaticBody3D" parent="Bird_Boss_TEXT/Retopo_Spine" index="0" unique_id=228842110]
@@ -1093,7 +1092,7 @@ stream = ExtResource("16_k348x")
 
 [node name="RockTEXT" parent="." unique_id=762527102 instance=ExtResource("19_2exwg")]
 
-[node name="Sphere" parent="RockTEXT" index="0" unique_id=290553638]
+[node name="Sphere" parent="RockTEXT" index="0" unique_id=1343680975]
 transform = Transform3D(2.632, 0, 0, 0, 2.632, 0, 0, 0, 2.632, 8.432863, 2.540554, -66.30743)
 
 [node name="StaticBody3D" type="StaticBody3D" parent="RockTEXT/Sphere" index="0" unique_id=472172317]
@@ -1103,7 +1102,7 @@ shape = SubResource("ConcavePolygonShape3D_vtrp1")
 
 [node name="RockTEXT2" parent="." unique_id=599351032 instance=ExtResource("19_2exwg")]
 
-[node name="Sphere" parent="RockTEXT2" index="0" unique_id=290553638]
+[node name="Sphere" parent="RockTEXT2" index="0" unique_id=1343680975]
 transform = Transform3D(2.0530927, -1.6468865, 0, 1.6468865, 2.0530927, 0, 0, 0, 2.632, 24.17521, 2.540554, -57.050484)
 
 [node name="StaticBody3D" type="StaticBody3D" parent="RockTEXT2/Sphere" index="0" unique_id=2132493178]
@@ -1113,7 +1112,7 @@ shape = SubResource("ConcavePolygonShape3D_vtrp1")
 
 [node name="RockTEXT3" parent="." unique_id=1317378519 instance=ExtResource("19_2exwg")]
 
-[node name="Sphere" parent="RockTEXT3" index="0" unique_id=290553638]
+[node name="Sphere" parent="RockTEXT3" index="0" unique_id=1343680975]
 transform = Transform3D(1.4446534, -1.1588274, 0, 1.1588274, 1.4446534, 0, 0, 0, 1.852, 23.803646, 1.2048483, -53.586002)
 
 [node name="StaticBody3D2" type="StaticBody3D" parent="RockTEXT3/Sphere" index="0" unique_id=2083458357]
@@ -1123,7 +1122,7 @@ shape = SubResource("ConcavePolygonShape3D_ka6ql")
 
 [node name="RockTEXT5" parent="." unique_id=47508063 instance=ExtResource("19_2exwg")]
 
-[node name="Sphere" parent="RockTEXT5" index="0" unique_id=290553638]
+[node name="Sphere" parent="RockTEXT5" index="0" unique_id=1343680975]
 transform = Transform3D(1.4446534, -1.1588274, 0, 1.1588274, 1.4446534, 0, 0, 0, 1.852, -8.261881, 1.2048483, 65.52772)
 
 [node name="StaticBody3D" type="StaticBody3D" parent="RockTEXT5/Sphere" index="0" unique_id=1588252081]
@@ -1178,7 +1177,7 @@ shape = SubResource("ConcavePolygonShape3D_dn1wd")
 
 [node name="RockTEXT4" parent="." unique_id=664676094 instance=ExtResource("19_2exwg")]
 
-[node name="Sphere" parent="RockTEXT4" index="0" unique_id=290553638]
+[node name="Sphere" parent="RockTEXT4" index="0" unique_id=1343680975]
 transform = Transform3D(1.4446534, -1.1588274, 0, 1.1588274, 1.4446534, 0, 0, 0, 1.852, -8.915727, 1.2048483, 5.539192)
 
 [node name="StaticBody3D" type="StaticBody3D" parent="RockTEXT4/Sphere" index="0" unique_id=60992897]
@@ -1207,7 +1206,7 @@ shape = SubResource("ConcavePolygonShape3D_xj8s2")
 [node name="RockTEXT6" parent="." unique_id=1381101466 instance=ExtResource("19_2exwg")]
 transform = Transform3D(0.77510005, 0, -0.6318386, 0, 1, 0, 0.6318386, 0, 0.77510005, 18.055134, 0, -10.647962)
 
-[node name="Sphere" parent="RockTEXT6" index="0" unique_id=290553638]
+[node name="Sphere" parent="RockTEXT6" index="0" unique_id=1343680975]
 transform = Transform3D(1.4446534, -1.1588274, 0, 1.1588274, 1.4446534, 0, 0, 0, 1.852, -8.915727, 1.2048483, 5.539192)
 
 [node name="StaticBody3D" type="StaticBody3D" parent="RockTEXT6/Sphere" index="0" unique_id=660217944]
@@ -1236,7 +1235,7 @@ shape = SubResource("ConcavePolygonShape3D_xj8s2")
 [node name="RockTEXT7" parent="." unique_id=1246986182 instance=ExtResource("19_2exwg")]
 transform = Transform3D(0.77510005, 0, -0.6318386, 0, 1, 0, 0.6318386, 0, 0.77510005, 18.055134, 0, -10.647962)
 
-[node name="Sphere" parent="RockTEXT7" index="0" unique_id=290553638]
+[node name="Sphere" parent="RockTEXT7" index="0" unique_id=1343680975]
 transform = Transform3D(2.1740005, -1.7438724, 6.9967875e-08, 1.7438724, 2.1740005, 5.612467e-08, -8.969661e-08, -4.9507064e-15, 2.787, -28.724567, 1.2048483, 14.538013)
 
 [node name="StaticBody3D" type="StaticBody3D" parent="RockTEXT7/Sphere" index="0" unique_id=446022989]
@@ -1247,7 +1246,7 @@ shape = SubResource("ConcavePolygonShape3D_wfbig")
 [node name="RockTEXT8" parent="." unique_id=575005469 instance=ExtResource("19_2exwg")]
 transform = Transform3D(0.77510005, 0, -0.6318386, 0, 1, 0, 0.6318386, 0, 0.77510005, 18.055134, 0, -59.225784)
 
-[node name="Sphere" parent="RockTEXT8" index="0" unique_id=290553638]
+[node name="Sphere" parent="RockTEXT8" index="0" unique_id=1343680975]
 transform = Transform3D(2.1740003, -1.7438724, 0, 1.7438724, 2.1740005, 5.612467e-08, -3.5762787e-07, 5.9604645e-08, 2.787, -6.1156464, 1.2048483, 13.343922)
 
 [node name="StaticBody3D" type="StaticBody3D" parent="RockTEXT8/Sphere" index="0" unique_id=383946132]
@@ -1258,7 +1257,7 @@ shape = SubResource("ConcavePolygonShape3D_wfbig")
 [node name="RockTEXT9" parent="." unique_id=161475362 instance=ExtResource("19_2exwg")]
 transform = Transform3D(0.77510005, 0, -0.6318386, 0, 1, 0, 0.6318386, 0, 0.77510005, 18.055134, 0, -59.225784)
 
-[node name="Sphere" parent="RockTEXT9" index="0" unique_id=290553638]
+[node name="Sphere" parent="RockTEXT9" index="0" unique_id=1343680975]
 transform = Transform3D(2.1740003, -1.7438724, 0, 1.7438724, 2.1740005, 5.612467e-08, -8.34465e-07, 5.9604645e-08, 2.787, -3.9532318, 8.550473, 20.130268)
 
 [node name="StaticBody3D" type="StaticBody3D" parent="RockTEXT9/Sphere" index="0" unique_id=922256108]
@@ -1269,7 +1268,7 @@ shape = SubResource("ConcavePolygonShape3D_wfbig")
 [node name="RockTEXT10" parent="." unique_id=1061380782 instance=ExtResource("19_2exwg")]
 transform = Transform3D(0.77510005, 0, -0.6318386, 0, 1, 0, 0.6318386, 0, 0.77510005, 18.055134, 0, -59.225784)
 
-[node name="Sphere" parent="RockTEXT10" index="0" unique_id=290553638]
+[node name="Sphere" parent="RockTEXT10" index="0" unique_id=1343680975]
 transform = Transform3D(0.9883238, -0.79278314, 2.9802322e-07, 0.7927831, 0.9883238, 2.1623288e-07, -4.172325e-07, 5.9604645e-08, 1.267, -4.8274612, 10.928354, 20.842918)
 
 [node name="StaticBody3D" type="StaticBody3D" parent="RockTEXT10/Sphere" index="0" unique_id=1460293922]
@@ -1357,6 +1356,100 @@ mesh = SubResource("ArrayMesh_0vwdp")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="RockTEXT10/Sphere10/StaticBody3D" unique_id=521990236]
 shape = SubResource("ConcavePolygonShape3D_p7kqp")
+
+[node name="Sphere11" type="MeshInstance3D" parent="RockTEXT10" unique_id=161441861]
+transform = Transform3D(1.5622704, -1.2617229, -3.7842405, -0.50363576, 3.9692025, -1.5313056, 3.9571142, 1.0032994, 1.2991226, 7.4415197, 1.7393165, 91.92338)
+mesh = SubResource("ArrayMesh_0vwdp")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="RockTEXT10/Sphere11" unique_id=736200209]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="RockTEXT10/Sphere11/StaticBody3D" unique_id=1157207739]
+shape = SubResource("ConcavePolygonShape3D_p7kqp")
+
+[node name="Sphere13" type="MeshInstance3D" parent="RockTEXT10" unique_id=786518908]
+transform = Transform3D(-1.900604, -1.0209454, -2.0083945, -1.9198623, 2.1089702, 0.7447589, 1.1790237, 1.7883526, -2.0248356, 17.75933, 8.366264, 98.19757)
+mesh = SubResource("ArrayMesh_0vwdp")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="RockTEXT10/Sphere13" unique_id=266605292]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="RockTEXT10/Sphere13/StaticBody3D" unique_id=677502626]
+shape = SubResource("ConcavePolygonShape3D_p7kqp")
+
+[node name="Sphere12" type="MeshInstance3D" parent="RockTEXT10" unique_id=1799463426]
+transform = Transform3D(-1.0713243, -0.5754825, -1.1320833, -1.0821799, 1.1887754, 0.41980252, 0.6645871, 1.0080509, -1.1413506, 11.291997, 1.7624044, 87.24817)
+mesh = SubResource("ArrayMesh_0vwdp")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="RockTEXT10/Sphere12" unique_id=1508621274]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="RockTEXT10/Sphere12/StaticBody3D" unique_id=541708757]
+shape = SubResource("ConcavePolygonShape3D_p7kqp")
+
+[node name="Sphere17" type="MeshInstance3D" parent="RockTEXT10" unique_id=530724844]
+transform = Transform3D(0.2393085, 0.050768748, 0.29651156, -0.08572011, 0.28881043, -0.02586592, -0.34879708, -0.036144998, 0.20979257, 13.751126, 0.26509798, 84.87053)
+mesh = SubResource("ArrayMesh_0vwdp")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="RockTEXT10/Sphere17" unique_id=638780849]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="RockTEXT10/Sphere17/StaticBody3D" unique_id=1052361400]
+shape = SubResource("ConcavePolygonShape3D_p7kqp")
+
+[node name="Sphere16" type="MeshInstance3D" parent="RockTEXT10" unique_id=735458269]
+transform = Transform3D(-3.6772697, -3.9291847, 1.6124539, -0.7463751, 2.6975183, 4.8710613, -4.1810765, 2.9741905, -2.2876995, 4.3098145, 5.57828, 88.09287)
+mesh = SubResource("ArrayMesh_0vwdp")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="RockTEXT10/Sphere16" unique_id=1320100248]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="RockTEXT10/Sphere16/StaticBody3D" unique_id=1409441227]
+shape = SubResource("ConcavePolygonShape3D_p7kqp")
+
+[node name="Sphere15" type="MeshInstance3D" parent="RockTEXT10" unique_id=1379354219]
+transform = Transform3D(-1.5087171, -4.203039, 0.87677956, -0.306224, 2.8855286, 2.648663, -1.7154201, 3.1814835, -1.2439475, 20.105341, 2.6484146, 96.81206)
+mesh = SubResource("ArrayMesh_0vwdp")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="RockTEXT10/Sphere15" unique_id=1914145437]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="RockTEXT10/Sphere15/StaticBody3D" unique_id=1226336433]
+shape = SubResource("ConcavePolygonShape3D_p7kqp")
+
+[node name="Sphere18" type="MeshInstance3D" parent="RockTEXT10" unique_id=1508323515]
+transform = Transform3D(-2.1820161, -4.070972, 0.09961733, -0.30449155, -3.6104574, -2.4848473, 4.589952, -4.9398932, -0.54634106, 64.23265, 2.6920662, 87.768005)
+mesh = SubResource("ArrayMesh_0vwdp")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="RockTEXT10/Sphere18" unique_id=167631095]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="RockTEXT10/Sphere18/StaticBody3D" unique_id=840070847]
+shape = SubResource("ConcavePolygonShape3D_p7kqp")
+
+[node name="Sphere19" type="MeshInstance3D" parent="RockTEXT10" unique_id=310724388]
+transform = Transform3D(1.5653727, 5.5965757, 2.3860996, -2.3370428, 6.435485, 2.496321, -2.6708899, 0.4480803, 3.1585197, 48.36225, 5.3490973, 108.00333)
+mesh = SubResource("ArrayMesh_0vwdp")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="RockTEXT10/Sphere19" unique_id=1404684915]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="RockTEXT10/Sphere19/StaticBody3D" unique_id=2062394626]
+shape = SubResource("ConcavePolygonShape3D_p7kqp")
+
+[node name="Sphere14" type="MeshInstance3D" parent="RockTEXT10" unique_id=417138270]
+transform = Transform3D(0.77012575, -2.8120003, 1.7124435, -1.2134526, -1.8772901, -2.5369697, 3.0606103, -0.036729813, -1.4367373, 6.6230774, 7.436365, 94.273056)
+mesh = SubResource("ArrayMesh_0vwdp")
+
+[node name="Sphere20" type="MeshInstance3D" parent="RockTEXT10" unique_id=1886306037]
+transform = Transform3D(-3.4556978, -0.22792664, 8.259579, -0.2726877, 4.256319, 0.41168472, -9.05562, -0.041189946, -3.164323, 13.408693, 20.4608, 63.211548)
+mesh = SubResource("ArrayMesh_0vwdp")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="RockTEXT10/Sphere20" unique_id=1580228637]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="RockTEXT10/Sphere20/StaticBody3D" unique_id=30460925]
+shape = SubResource("ConcavePolygonShape3D_sd8op")
+
+[node name="Sphere21" type="MeshInstance3D" parent="RockTEXT10" unique_id=1789006372]
+transform = Transform3D(-2.1956863, 0.83423066, -4.552059, -0.45660174, 9.346336, 0.5021232, 4.242524, 1.9991709, -2.65834, 19.944391, 4.2306786, 45.762962)
+mesh = SubResource("ArrayMesh_0vwdp")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="RockTEXT10/Sphere21" unique_id=1846979152]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="RockTEXT10/Sphere21/StaticBody3D" unique_id=1568766957]
+shape = SubResource("ConcavePolygonShape3D_sd8op")
 
 [node name="AudioStreamPlayer3D2" type="AudioStreamPlayer3D" parent="." unique_id=1478347786]
 transform = Transform3D(0.505, 0, 0, 0, 0.505, 0, 0, 0, 0.357, -13.610731, 0, 20.2023)
