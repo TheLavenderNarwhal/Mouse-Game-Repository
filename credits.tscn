@@ -1,0 +1,28 @@
+[gd_scene format=3 uid="uid://d4noef4x4xhke"]
+
+[ext_resource type="Script" uid="uid://b47hpqjd2evhp" path="res://credits.gd" id="1_c1t8d"]
+[ext_resource type="Texture2D" uid="uid://i6vkq1lv21k4" path="res://ofmiceandmen_creds.png" id="1_nm7lk"]
+
+[node name="Credits" type="Node2D" unique_id=1639625582]
+script = ExtResource("1_c1t8d")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1362266876]
+position = Vector2(572.00006, 333)
+scale = Vector2(1.2133104, 0.98749995)
+texture = ExtResource("1_nm7lk")
+
+[node name="Control" type="Control" parent="." unique_id=2043544231]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="Back" type="Button" parent="Control" unique_id=2008175665]
+layout_mode = 0
+offset_left = 1087.0
+offset_top = 11.0
+offset_right = 1136.0
+offset_bottom = 59.0
+text = "X"
+
+[connection signal="pressed" from="Control/Back" to="." method="_on_back_pressed"]

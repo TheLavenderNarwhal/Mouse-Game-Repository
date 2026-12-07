@@ -1,7 +1,8 @@
 extends Camera3D
+class_name Player
 
-@export var move_speed: float = 5.0
-@export var mouse_sensitivity: float = 0.002
+@export var move_speed: float = 6.0
+@export var mouse_sensitivity: float = 0.003
 
 var free_fly_enabled := false
 
