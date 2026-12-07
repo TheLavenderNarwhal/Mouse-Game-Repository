@@ -58,3 +58,4 @@ func _process(delta):
 
 	if direction != Vector3.ZERO:
 		global_position += direction.normalized() * move_speed * delta
+	
