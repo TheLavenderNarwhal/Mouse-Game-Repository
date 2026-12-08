@@ -3,8 +3,8 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://bb328n2c7jw7g"
-path.s3tc="res://.godot/imported/RockTEXT_Unnamed Layering Project_Default_DefaultBaseColor-2048x2048.png-fdbc28882426970f471438dddc11903b.s3tc.ctex"
-path.etc2="res://.godot/imported/RockTEXT_Unnamed Layering Project_Default_DefaultBaseColor-2048x2048.png-fdbc28882426970f471438dddc11903b.etc2.ctex"
+path.s3tc="res://.godot/imported/RockTEXT_Unnamed Layering Project_Default_DefaultBaseColor-2048x2048.png-ab0e8144c8f5711e8d1178946648dee8.s3tc.ctex"
+path.etc2="res://.godot/imported/RockTEXT_Unnamed Layering Project_Default_DefaultBaseColor-2048x2048.png-ab0e8144c8f5711e8d1178946648dee8.etc2.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
@@ -15,8 +15,8 @@ generator_parameters={
 
 [deps]
 
-source_file="res://RockTEXT_Unnamed Layering Project_Default_DefaultBaseColor-2048x2048.png"
-dest_files=["res://.godot/imported/RockTEXT_Unnamed Layering Project_Default_DefaultBaseColor-2048x2048.png-fdbc28882426970f471438dddc11903b.s3tc.ctex", "res://.godot/imported/RockTEXT_Unnamed Layering Project_Default_DefaultBaseColor-2048x2048.png-fdbc28882426970f471438dddc11903b.etc2.ctex"]
+source_file="res://Map/Rocks/RockTEXT_Unnamed Layering Project_Default_DefaultBaseColor-2048x2048.png"
+dest_files=["res://.godot/imported/RockTEXT_Unnamed Layering Project_Default_DefaultBaseColor-2048x2048.png-ab0e8144c8f5711e8d1178946648dee8.s3tc.ctex", "res://.godot/imported/RockTEXT_Unnamed Layering Project_Default_DefaultBaseColor-2048x2048.png-ab0e8144c8f5711e8d1178946648dee8.etc2.ctex"]
 
 [params]
 

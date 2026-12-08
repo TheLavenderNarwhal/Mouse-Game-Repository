@@ -25,6 +25,15 @@ window/size/mode=3
 window/stretch/mode="canvas_items"
 window/stretch/aspect="expand"
 
+[file_customization]
+
+folder_colors={
+"res://Characters/": "red",
+"res://Map/": "orange",
+"res://Menus/": "yellow",
+"res://Player/": "green"
+}
+
 [input]
 
 move_forward={

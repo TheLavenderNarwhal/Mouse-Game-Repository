@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://d2jt8h0oor4yb"
-path="res://.godot/imported/Giant Snake_TEXT.glb-7fef3fdfae3ce69bed12eebd5a47ccae.scn"
+path="res://.godot/imported/Giant Snake_TEXT.glb-e8d38bf9b9e7af1e486baaad92a19ed5.scn"
 
 [deps]
 
-source_file="res://Giant Snake_TEXT.glb"
-dest_files=["res://.godot/imported/Giant Snake_TEXT.glb-7fef3fdfae3ce69bed12eebd5a47ccae.scn"]
+source_file="res://Characters/Snake/Giant Snake_TEXT.glb"
+dest_files=["res://.godot/imported/Giant Snake_TEXT.glb-e8d38bf9b9e7af1e486baaad92a19ed5.scn"]
 
 [params]
 

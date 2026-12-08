@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://dvsfvklhvh1ia"
-path="res://.godot/imported/_0008_AllSkyFree_Screen_02.jpg-f7bffd00736d556a8b4a1ce92f969b97.ctex"
+path="res://.godot/imported/_0008_AllSkyFree_Screen_02.jpg-a45793692fb27b310bd36813b69ef0f3.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://AllSkyFree_Godot-10e858fef0a9c5fa071de8bc191c3b4bef00edda/Screenshots/_0008_AllSkyFree_Screen_02.jpg"
-dest_files=["res://.godot/imported/_0008_AllSkyFree_Screen_02.jpg-f7bffd00736d556a8b4a1ce92f969b97.ctex"]
+source_file="res://Map/AllSkyFree_Godot-10e858fef0a9c5fa071de8bc191c3b4bef00edda/Screenshots/_0008_AllSkyFree_Screen_02.jpg"
+dest_files=["res://.godot/imported/_0008_AllSkyFree_Screen_02.jpg-a45793692fb27b310bd36813b69ef0f3.ctex"]
 
 [params]
 

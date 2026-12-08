@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://dqlv5yxtle38e"
-path="res://.godot/imported/Canyon TEXT.glb-c4dc5f08d9d5f1626c7b4327d236b622.scn"
+path="res://.godot/imported/Canyon TEXT.glb-8889ea5c6ec1c4e89c881bdcfc860276.scn"
 
 [deps]
 
-source_file="res://Canyon TEXT.glb"
-dest_files=["res://.godot/imported/Canyon TEXT.glb-c4dc5f08d9d5f1626c7b4327d236b622.scn"]
+source_file="res://Map/Canyon/Canyon TEXT.glb"
+dest_files=["res://.godot/imported/Canyon TEXT.glb-8889ea5c6ec1c4e89c881bdcfc860276.scn"]
 
 [params]
 

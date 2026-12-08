@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://dlqne0fx131jl"
-path="res://.godot/imported/Bird_Boss_TEXT.glb-3c74c39e31d71507ba73399dab81019e.scn"
+path="res://.godot/imported/Bird_Boss_TEXT.glb-7d70887625e0055a73d39da8bde32251.scn"
 
 [deps]
 
-source_file="res://Bird_Boss_TEXT.glb"
-dest_files=["res://.godot/imported/Bird_Boss_TEXT.glb-3c74c39e31d71507ba73399dab81019e.scn"]
+source_file="res://Characters/Bird/Bird_Boss_TEXT.glb"
+dest_files=["res://.godot/imported/Bird_Boss_TEXT.glb-7d70887625e0055a73d39da8bde32251.scn"]
 
 [params]
 

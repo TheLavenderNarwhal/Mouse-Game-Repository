@@ -3,8 +3,8 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://ckh0xip16grxo"
-path.s3tc="res://.godot/imported/Canyon TEXT_Unnamed Layering Project_1_Default_DefaultBaseColor-2048x2048.png-cb5d006cd9c4ef14feb9c955cae773c5.s3tc.ctex"
-path.etc2="res://.godot/imported/Canyon TEXT_Unnamed Layering Project_1_Default_DefaultBaseColor-2048x2048.png-cb5d006cd9c4ef14feb9c955cae773c5.etc2.ctex"
+path.s3tc="res://.godot/imported/Canyon TEXT_Unnamed Layering Project_1_Default_DefaultBaseColor-2048x2048.png-2a984fc39fcf3ec0b75817d8f4fe88d7.s3tc.ctex"
+path.etc2="res://.godot/imported/Canyon TEXT_Unnamed Layering Project_1_Default_DefaultBaseColor-2048x2048.png-2a984fc39fcf3ec0b75817d8f4fe88d7.etc2.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
@@ -15,8 +15,8 @@ generator_parameters={
 
 [deps]
 
-source_file="res://Canyon TEXT_Unnamed Layering Project_1_Default_DefaultBaseColor-2048x2048.png"
-dest_files=["res://.godot/imported/Canyon TEXT_Unnamed Layering Project_1_Default_DefaultBaseColor-2048x2048.png-cb5d006cd9c4ef14feb9c955cae773c5.s3tc.ctex", "res://.godot/imported/Canyon TEXT_Unnamed Layering Project_1_Default_DefaultBaseColor-2048x2048.png-cb5d006cd9c4ef14feb9c955cae773c5.etc2.ctex"]
+source_file="res://Map/Canyon/Canyon TEXT_Unnamed Layering Project_1_Default_DefaultBaseColor-2048x2048.png"
+dest_files=["res://.godot/imported/Canyon TEXT_Unnamed Layering Project_1_Default_DefaultBaseColor-2048x2048.png-2a984fc39fcf3ec0b75817d8f4fe88d7.s3tc.ctex", "res://.godot/imported/Canyon TEXT_Unnamed Layering Project_1_Default_DefaultBaseColor-2048x2048.png-2a984fc39fcf3ec0b75817d8f4fe88d7.etc2.ctex"]
 
 [params]
 

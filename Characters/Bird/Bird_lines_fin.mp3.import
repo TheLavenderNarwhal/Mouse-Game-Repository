@@ -3,12 +3,12 @@
 importer="mp3"
 type="AudioStreamMP3"
 uid="uid://crt2thegn7b80"
-path="res://.godot/imported/Bird_lines_fin.mp3-b5cdcbff762f9e720f1327b5d6d437b3.mp3str"
+path="res://.godot/imported/Bird_lines_fin.mp3-0a79fb352de8a89d13d1881bc0fa168e.mp3str"
 
 [deps]
 
-source_file="res://Bird_lines_fin.mp3"
-dest_files=["res://.godot/imported/Bird_lines_fin.mp3-b5cdcbff762f9e720f1327b5d6d437b3.mp3str"]
+source_file="res://Characters/Bird/Bird_lines_fin.mp3"
+dest_files=["res://.godot/imported/Bird_lines_fin.mp3-0a79fb352de8a89d13d1881bc0fa168e.mp3str"]
 
 [params]
 

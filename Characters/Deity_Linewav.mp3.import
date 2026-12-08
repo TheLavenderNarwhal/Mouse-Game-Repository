@@ -3,12 +3,12 @@
 importer="mp3"
 type="AudioStreamMP3"
 uid="uid://jee4jx4nfcip"
-path="res://.godot/imported/Deity_Linewav.mp3-0b6bdb3e30bffe534ac9752d73a289c3.mp3str"
+path="res://.godot/imported/Deity_Linewav.mp3-ef8ef0323bbdb6cd179d37d2e45c8798.mp3str"
 
 [deps]
 
-source_file="res://Deity_Linewav.mp3"
-dest_files=["res://.godot/imported/Deity_Linewav.mp3-0b6bdb3e30bffe534ac9752d73a289c3.mp3str"]
+source_file="res://Characters/Deity_Linewav.mp3"
+dest_files=["res://.godot/imported/Deity_Linewav.mp3-ef8ef0323bbdb6cd179d37d2e45c8798.mp3str"]
 
 [params]
 

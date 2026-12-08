@@ -3,8 +3,8 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://ceons8ei3ydft"
-path.s3tc="res://.godot/imported/floor text_Unnamed Layering Project_1_Default_DefaultNormal_1-2048x2048.png-029e477c9656de0988828d4584311893.s3tc.ctex"
-path.etc2="res://.godot/imported/floor text_Unnamed Layering Project_1_Default_DefaultNormal_1-2048x2048.png-029e477c9656de0988828d4584311893.etc2.ctex"
+path.s3tc="res://.godot/imported/floor text_Unnamed Layering Project_1_Default_DefaultNormal_1-2048x2048.png-99db328949c9c331df9bad25b2e07f02.s3tc.ctex"
+path.etc2="res://.godot/imported/floor text_Unnamed Layering Project_1_Default_DefaultNormal_1-2048x2048.png-99db328949c9c331df9bad25b2e07f02.etc2.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
@@ -15,8 +15,8 @@ generator_parameters={
 
 [deps]
 
-source_file="res://floor text_Unnamed Layering Project_1_Default_DefaultNormal_1-2048x2048.png"
-dest_files=["res://.godot/imported/floor text_Unnamed Layering Project_1_Default_DefaultNormal_1-2048x2048.png-029e477c9656de0988828d4584311893.s3tc.ctex", "res://.godot/imported/floor text_Unnamed Layering Project_1_Default_DefaultNormal_1-2048x2048.png-029e477c9656de0988828d4584311893.etc2.ctex"]
+source_file="res://Map/Floor/floor text_Unnamed Layering Project_1_Default_DefaultNormal_1-2048x2048.png"
+dest_files=["res://.godot/imported/floor text_Unnamed Layering Project_1_Default_DefaultNormal_1-2048x2048.png-99db328949c9c331df9bad25b2e07f02.s3tc.ctex", "res://.godot/imported/floor text_Unnamed Layering Project_1_Default_DefaultNormal_1-2048x2048.png-99db328949c9c331df9bad25b2e07f02.etc2.ctex"]
 
 [params]
 

@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://bnn2fo6p4n45p"
-path="res://.godot/imported/rat_boss_reto_w_texture.glb-e534a7ec91368491f213fc0752c5b315.scn"
+path="res://.godot/imported/rat_boss_reto_w_texture.glb-0e8ab9a2a9cf206c93298bc5b7c62f50.scn"
 
 [deps]
 
-source_file="res://rat_boss_reto_w_texture.glb"
-dest_files=["res://.godot/imported/rat_boss_reto_w_texture.glb-e534a7ec91368491f213fc0752c5b315.scn"]
+source_file="res://Characters/Rat/rat_boss_reto_w_texture.glb"
+dest_files=["res://.godot/imported/rat_boss_reto_w_texture.glb-0e8ab9a2a9cf206c93298bc5b7c62f50.scn"]
 
 [params]
 

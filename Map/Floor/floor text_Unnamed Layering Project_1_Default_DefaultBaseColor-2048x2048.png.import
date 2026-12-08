@@ -3,8 +3,8 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://b3hrpw813g81m"
-path.s3tc="res://.godot/imported/floor text_Unnamed Layering Project_1_Default_DefaultBaseColor-2048x2048.png-b11bf0972a2ad9c334f0b2db5db6719a.s3tc.ctex"
-path.etc2="res://.godot/imported/floor text_Unnamed Layering Project_1_Default_DefaultBaseColor-2048x2048.png-b11bf0972a2ad9c334f0b2db5db6719a.etc2.ctex"
+path.s3tc="res://.godot/imported/floor text_Unnamed Layering Project_1_Default_DefaultBaseColor-2048x2048.png-dab018e232e844f71729855a2b8dea97.s3tc.ctex"
+path.etc2="res://.godot/imported/floor text_Unnamed Layering Project_1_Default_DefaultBaseColor-2048x2048.png-dab018e232e844f71729855a2b8dea97.etc2.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
@@ -15,8 +15,8 @@ generator_parameters={
 
 [deps]
 
-source_file="res://floor text_Unnamed Layering Project_1_Default_DefaultBaseColor-2048x2048.png"
-dest_files=["res://.godot/imported/floor text_Unnamed Layering Project_1_Default_DefaultBaseColor-2048x2048.png-b11bf0972a2ad9c334f0b2db5db6719a.s3tc.ctex", "res://.godot/imported/floor text_Unnamed Layering Project_1_Default_DefaultBaseColor-2048x2048.png-b11bf0972a2ad9c334f0b2db5db6719a.etc2.ctex"]
+source_file="res://Map/Floor/floor text_Unnamed Layering Project_1_Default_DefaultBaseColor-2048x2048.png"
+dest_files=["res://.godot/imported/floor text_Unnamed Layering Project_1_Default_DefaultBaseColor-2048x2048.png-dab018e232e844f71729855a2b8dea97.s3tc.ctex", "res://.godot/imported/floor text_Unnamed Layering Project_1_Default_DefaultBaseColor-2048x2048.png-dab018e232e844f71729855a2b8dea97.etc2.ctex"]
 
 [params]
 

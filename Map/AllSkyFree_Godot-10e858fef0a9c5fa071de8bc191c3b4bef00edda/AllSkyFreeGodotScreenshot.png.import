@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://e0jet3hqrkxk"
-path="res://.godot/imported/AllSkyFreeGodotScreenshot.png-fbabe52a4220377964a4f3a613dbca48.ctex"
+path="res://.godot/imported/AllSkyFreeGodotScreenshot.png-3eab0f67cb97e138155e1df5a57a498b.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://AllSkyFree_Godot-10e858fef0a9c5fa071de8bc191c3b4bef00edda/AllSkyFreeGodotScreenshot.png"
-dest_files=["res://.godot/imported/AllSkyFreeGodotScreenshot.png-fbabe52a4220377964a4f3a613dbca48.ctex"]
+source_file="res://Map/AllSkyFree_Godot-10e858fef0a9c5fa071de8bc191c3b4bef00edda/AllSkyFreeGodotScreenshot.png"
+dest_files=["res://.godot/imported/AllSkyFreeGodotScreenshot.png-3eab0f67cb97e138155e1df5a57a498b.ctex"]
 
 [params]
 

@@ -3,12 +3,12 @@
 importer="mp3"
 type="AudioStreamMP3"
 uid="uid://btqtr3kcsr73o"
-path="res://.godot/imported/Rat_Line_1fin.mp3-156f307aecf2cb4d5948606416097566.mp3str"
+path="res://.godot/imported/Rat_Line_1fin.mp3-95c258adca3a885de0465fda680b6ec7.mp3str"
 
 [deps]
 
-source_file="res://Rat_Line_1fin.mp3"
-dest_files=["res://.godot/imported/Rat_Line_1fin.mp3-156f307aecf2cb4d5948606416097566.mp3str"]
+source_file="res://Characters/Rat/Rat_Line_1fin.mp3"
+dest_files=["res://.godot/imported/Rat_Line_1fin.mp3-95c258adca3a885de0465fda680b6ec7.mp3str"]
 
 [params]
 

@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://c2f8gv804dyts"
-path="res://.godot/imported/spotyellow.blend-8c0db6fb22c5e52b31aeb668c8e19442.scn"
+path="res://.godot/imported/spotyellow.blend-ec42fecdeaf702f601e21acec6e01be1.scn"
 
 [deps]
 
-source_file="res://spotyellow.blend"
-dest_files=["res://.godot/imported/spotyellow.blend-8c0db6fb22c5e52b31aeb668c8e19442.scn"]
+source_file="res://Map/Glow Spot/spotyellow.blend"
+dest_files=["res://.godot/imported/spotyellow.blend-ec42fecdeaf702f601e21acec6e01be1.scn"]
 
 [params]
 

@@ -3,8 +3,8 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://ci88l5lqhftdq"
-path.s3tc="res://.godot/imported/_0005_AllSkyFree_Screen_05.jpg-de93e9596e4f0c0677c2601b3a4dc3fb.s3tc.ctex"
-path.etc2="res://.godot/imported/_0005_AllSkyFree_Screen_05.jpg-de93e9596e4f0c0677c2601b3a4dc3fb.etc2.ctex"
+path.s3tc="res://.godot/imported/_0005_AllSkyFree_Screen_05.jpg-9f530e8814458dc786b6c306bdf0782f.s3tc.ctex"
+path.etc2="res://.godot/imported/_0005_AllSkyFree_Screen_05.jpg-9f530e8814458dc786b6c306bdf0782f.etc2.ctex"
 metadata={
 "imported_formats": ["s3tc_bptc", "etc2_astc"],
 "vram_texture": true
@@ -12,8 +12,8 @@ metadata={
 
 [deps]
 
-source_file="res://AllSkyFree_Godot-10e858fef0a9c5fa071de8bc191c3b4bef00edda/Screenshots/_0005_AllSkyFree_Screen_05.jpg"
-dest_files=["res://.godot/imported/_0005_AllSkyFree_Screen_05.jpg-de93e9596e4f0c0677c2601b3a4dc3fb.s3tc.ctex", "res://.godot/imported/_0005_AllSkyFree_Screen_05.jpg-de93e9596e4f0c0677c2601b3a4dc3fb.etc2.ctex"]
+source_file="res://Map/AllSkyFree_Godot-10e858fef0a9c5fa071de8bc191c3b4bef00edda/Screenshots/_0005_AllSkyFree_Screen_05.jpg"
+dest_files=["res://.godot/imported/_0005_AllSkyFree_Screen_05.jpg-9f530e8814458dc786b6c306bdf0782f.s3tc.ctex", "res://.godot/imported/_0005_AllSkyFree_Screen_05.jpg-9f530e8814458dc786b6c306bdf0782f.etc2.ctex"]
 
 [params]
 

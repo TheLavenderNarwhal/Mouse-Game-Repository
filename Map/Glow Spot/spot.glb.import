@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://8hg0cghma2tr"
-path="res://.godot/imported/spot.glb-cda2040d59db9fa4699e0e410e97706a.scn"
+path="res://.godot/imported/spot.glb-98780cfc1e222df6330b2ee85caee85a.scn"
 
 [deps]
 
-source_file="res://spot.glb"
-dest_files=["res://.godot/imported/spot.glb-cda2040d59db9fa4699e0e410e97706a.scn"]
+source_file="res://Map/Glow Spot/spot.glb"
+dest_files=["res://.godot/imported/spot.glb-98780cfc1e222df6330b2ee85caee85a.scn"]
 
 [params]
 

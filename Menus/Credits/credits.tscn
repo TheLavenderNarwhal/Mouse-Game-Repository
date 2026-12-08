@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://d4noef4x4xhke"]
 
-[ext_resource type="Script" uid="uid://b47hpqjd2evhp" path="res://credits.gd" id="1_c1t8d"]
-[ext_resource type="Texture2D" uid="uid://i6vkq1lv21k4" path="res://ofmiceandmen_creds.png" id="1_nm7lk"]
+[ext_resource type="Script" uid="uid://b47hpqjd2evhp" path="res://Menus/Credits/credits.gd" id="1_c1t8d"]
+[ext_resource type="Texture2D" uid="uid://i6vkq1lv21k4" path="res://Menus/Credits/ofmiceandmen_creds.png" id="1_nm7lk"]
 
 [node name="Credits" type="Node2D" unique_id=1639625582]
 script = ExtResource("1_c1t8d")

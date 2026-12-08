@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://caf8xxb8efyrg"
-path="res://.godot/imported/ofmiceandmen_endscreen.png-fed4e2608643c2e7b078a735752c440f.ctex"
+path="res://.godot/imported/ofmiceandmen_endscreen.png-3c28aafcb3963b2e07afcfbbca14cf90.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://ofmiceandmen_endscreen.png"
-dest_files=["res://.godot/imported/ofmiceandmen_endscreen.png-fed4e2608643c2e7b078a735752c440f.ctex"]
+source_file="res://Menus/End Screen/ofmiceandmen_endscreen.png"
+dest_files=["res://.godot/imported/ofmiceandmen_endscreen.png-3c28aafcb3963b2e07afcfbbca14cf90.ctex"]
 
 [params]
 

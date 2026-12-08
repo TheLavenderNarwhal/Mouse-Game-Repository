@@ -3,12 +3,12 @@
 importer="mp3"
 type="AudioStreamMP3"
 uid="uid://drjmmyjb4t8a8"
-path="res://.godot/imported/Snake_lines_fin.mp3-fe05137b62af65915f0c08022740393d.mp3str"
+path="res://.godot/imported/Snake_lines_fin.mp3-03f406fd4a0f3f061b7f3f98f591352d.mp3str"
 
 [deps]
 
-source_file="res://Snake_lines_fin.mp3"
-dest_files=["res://.godot/imported/Snake_lines_fin.mp3-fe05137b62af65915f0c08022740393d.mp3str"]
+source_file="res://Characters/Snake/Snake_lines_fin.mp3"
+dest_files=["res://.godot/imported/Snake_lines_fin.mp3-03f406fd4a0f3f061b7f3f98f591352d.mp3str"]
 
 [params]
 

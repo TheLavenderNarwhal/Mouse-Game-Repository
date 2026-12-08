@@ -3,12 +3,12 @@
 importer="mp3"
 type="AudioStreamMP3"
 uid="uid://cg3v1vb1blwht"
-path="res://.godot/imported/Cat_lines_fin.mp3-65409b68694aee18aea369090cefcbc9.mp3str"
+path="res://.godot/imported/Cat_lines_fin.mp3-8a93c9b5f6b67a92396dd3b636d08f85.mp3str"
 
 [deps]
 
-source_file="res://Cat_lines_fin.mp3"
-dest_files=["res://.godot/imported/Cat_lines_fin.mp3-65409b68694aee18aea369090cefcbc9.mp3str"]
+source_file="res://Characters/Cat/Cat_lines_fin.mp3"
+dest_files=["res://.godot/imported/Cat_lines_fin.mp3-8a93c9b5f6b67a92396dd3b636d08f85.mp3str"]
 
 [params]
 

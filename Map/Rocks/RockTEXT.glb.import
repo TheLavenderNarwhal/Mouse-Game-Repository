@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://c5verqudn01or"
-path="res://.godot/imported/RockTEXT.glb-2f6323406f64250e4260f97274039b3e.scn"
+path="res://.godot/imported/RockTEXT.glb-728eb2215910a95e486048448831bd61.scn"
 
 [deps]
 
-source_file="res://RockTEXT.glb"
-dest_files=["res://.godot/imported/RockTEXT.glb-2f6323406f64250e4260f97274039b3e.scn"]
+source_file="res://Map/Rocks/RockTEXT.glb"
+dest_files=["res://.godot/imported/RockTEXT.glb-728eb2215910a95e486048448831bd61.scn"]
 
 [params]
 
