@@ -42,6 +42,11 @@ func reset_scene() -> void:
 	
 	# Reload the active scene from its file
 	get_tree().reload_current_scene()
+
+
+func _unhandled_input(event: InputEvent) -> void:
+	if event.is_action_pressed(\"quit_game\"):
+		get_tree().quit()
 "
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_svtcy"]
@@ -100,7 +105,7 @@ volumetric_fog_albedo = Color(0.56078005, 0.64320415, 0.5542217, 1)
 volumetric_fog_emission = Color(0.59882087, 0.25816777, 0.17827174, 1)
 volumetric_fog_anisotropy = 0.06
 volumetric_fog_length = 334.8
-volumetric_fog_detail_spread = 1.0717735
+volumetric_fog_detail_spread = 1.8025012
 volumetric_fog_ambient_inject = 0.73
 volumetric_fog_sky_affect = 0.165
 
@@ -364,7 +369,30 @@ data = PackedVector3Array(-0.991, -0.122099996, 0.1792, -0.83089995, 0.0937, 0.6
 data = PackedVector3Array(-0.991, -0.122099996, 0.1792, -0.83089995, 0.0937, 0.6213, -0.7683, -0.5901, 0.4231, 0.1522, -0.92069995, 0.3678, -0.4403, -0.9546, 0.21669999, -0.1847, -0.86439997, 0.4059, -0.1847, -0.86439997, 0.4059, -0.1244, -0.7463, 0.654, 0.1522, -0.92069995, 0.3678, -0.7683, -0.5901, 0.4231, -0.4403, -0.9546, 0.21669999, -0.6814, -0.8544, -0.30679998, -0.7683, -0.5901, 0.4231, -0.1847, -0.86439997, 0.4059, -0.4403, -0.9546, 0.21669999, -0.9472, 0.2672, -0.0925, -0.8068, 0.55329996, 0.0369, -0.83089995, 0.0937, 0.6213, -0.4466, 0.34669998, 0.7449, 0.2065, 0.189, 1.0411999, 0.0689, 0.162, 1.0983, -0.8068, 0.55329996, 0.0369, -0.7062, 0.4145, 0.5796, -0.83089995, 0.0937, 0.6213, -0.7062, 0.4145, 0.5796, -0.4466, 0.34669998, 0.7449, -0.2571, 0.020499999, 0.98249996, -0.7062, 0.4145, 0.5796, -0.0111, 0.5879, 0.3548, -0.4466, 0.34669998, 0.7449, -0.7062, 0.4145, 0.5796, -0.2543, 0.6785, 0.0030999999, -0.0111, 0.5879, 0.3548, -0.4466, 0.34669998, 0.7449, -0.0111, 0.5879, 0.3548, 0.2065, 0.189, 1.0411999, -1.0769, -0.5786, -0.6732, -1.1952, -0.23169999, -0.32299998, -0.7683, -0.5901, 0.4231, -0.7683, -0.5901, 0.4231, -1.1952, -0.23169999, -0.32299998, -0.991, -0.122099996, 0.1792, -1.1952, -0.23169999, -0.32299998, -1.0769, -0.5786, -0.6732, -0.6091, -0.24329999, -0.8861, -0.6814, -0.8544, -0.30679998, -1.0769, -0.5786, -0.6732, -0.7683, -0.5901, 0.4231, -0.5124, -0.8351, -0.8343, -0.6814, -0.8544, -0.30679998, -0.30699998, -0.9325, -0.4508, -0.1866, -0.315, -1.0749, -0.5124, -0.8351, -0.8343, -0.1033, -0.94629997, -0.9691, -1.1952, -0.23169999, -0.32299998, -0.4843, 0.5245, -0.2924, -0.9472, 0.2672, -0.0925, -0.8068, 0.55329996, 0.0369, -0.9472, 0.2672, -0.0925, -0.4843, 0.5245, -0.2924, -0.4843, 0.5245, -0.2924, -1.1952, -0.23169999, -0.32299998, -0.38149998, 0.097399995, -0.7675, -0.2608, 0.49249998, -0.48909998, -0.38149998, 0.097399995, -0.7675, -0.1564, 0.2692, -0.85789996, -0.2608, 0.49249998, -0.48909998, 0.0121, 0.4868, -0.79209995, 0.12979999, 0.5047, -0.7478, -0.1564, 0.2692, -0.85789996, -0.27519998, -0.2676, -1.0099, 0.059, -0.1881, -1.0278, 0.2065, 0.189, 1.0411999, 0.1068, -0.4348, 1.0222, 0.0689, 0.162, 1.0983, 0.6051, -0.7517, 0.9097, -0.1244, -0.7463, 0.654, 0.1068, -0.4348, 1.0222, 0.2065, 0.189, 1.0411999, 0.7341, -0.0787, 1.0008, 0.1068, -0.4348, 1.0222, 0.1068, -0.4348, 1.0222, 0.7341, -0.0787, 1.0008, 0.8131, -0.58849996, 0.9644, 0.4348, -0.89309996, 0.1586, -0.4403, -0.9546, 0.21669999, 0.1522, -0.92069995, 0.3678, 0.1522, -0.92069995, 0.3678, -0.1244, -0.7463, 0.654, 0.2749, -0.78279996, 0.6717, 0.6051, -0.7517, 0.9097, 0.1522, -0.92069995, 0.3678, 0.2749, -0.78279996, 0.6717, 0.4348, -0.89309996, 0.1586, 0.1522, -0.92069995, 0.3678, 0.6051, -0.7517, 0.9097, 0.41349998, -0.927, -0.21149999, 0.4348, -0.89309996, 0.1586, 0.81369996, -0.84389997, 0.2647, 0.4348, -0.89309996, 0.1586, 0.6051, -0.7517, 0.9097, 0.81369996, -0.84389997, 0.2647, 0.039, 0.61649996, -0.3288, -0.2608, 0.49249998, -0.48909998, 0.12979999, 0.5047, -0.7478, 0.039, 0.61649996, -0.3288, -0.4843, 0.5245, -0.2924, -0.2608, 0.49249998, -0.48909998, 0.7341, -0.0787, 1.0008, 0.9284, -0.4741, 0.9159, 0.8131, -0.58849996, 0.9644, 0.9284, -0.4741, 0.9159, 0.7341, -0.0787, 1.0008, 0.83199996, 0.1444, 0.9273, 0.9284, -0.4741, 0.9159, 0.81369996, -0.84389997, 0.2647, 0.8131, -0.58849996, 0.9644, 0.9284, -0.4741, 0.9159, 0.9054, 0.2583, 0.7263, 0.91319996, -0.5031, 0.2926, 1.0234, 0.3689, 0.2075, 1.0351, -0.4358, -0.36879998, 0.91319996, -0.5031, 0.2926, 0.2065, 0.189, 1.0411999, 0.6432, 0.3706, 0.8199, 0.83199996, 0.1444, 0.9273, 0.83199996, 0.1444, 0.9273, 0.7341, -0.0787, 1.0008, 0.2065, 0.189, 1.0411999, 0.221, 0.5634, 0.45999998, 0.6432, 0.3706, 0.8199, -0.0111, 0.5879, 0.3548, 0.70229995, 0.6673, 0.3979, 0.6432, 0.3706, 0.8199, 0.221, 0.5634, 0.45999998, 0.221, 0.5634, 0.45999998, 0.5582, 0.7499, 0.2302, 0.70229995, 0.6673, 0.3979, 0.5582, 0.7499, 0.2302, 0.79649997, 0.7048, -0.1073, 0.70229995, 0.6673, 0.3979, 0.79649997, 0.7048, -0.1073, 0.9395, 0.4209, 0.60389996, 0.70229995, 0.6673, 0.3979, -0.30699998, -0.9325, -0.4508, -0.4403, -0.9546, 0.21669999, 0.4348, -0.89309996, 0.1586, 0.41349998, -0.927, -0.21149999, -0.30699998, -0.9325, -0.4508, 0.4348, -0.89309996, 0.1586, 0.84, -0.9529, -0.3945, 0.44979998, -0.9144, -0.8556, 0.41349998, -0.927, -0.21149999, 0.65209997, -0.5349, -0.77879995, 0.44979998, -0.9144, -0.8556, 0.84, -0.9529, -0.3945, 0.64669997, 0.4646, -0.6541, 0.5588, 0.0424, -0.7879, 0.65209997, -0.5349, -0.77879995, 0.059, -0.1881, -1.0278, -0.1866, -0.315, -1.0749, -0.1033, -0.94629997, -0.9691, 0.059, -0.1881, -1.0278, -0.1033, -0.94629997, -0.9691, 0.44979998, -0.9144, -0.8556, 0.5119, -0.2728, -0.92539996, 0.059, -0.1881, -1.0278, 0.44979998, -0.9144, -0.8556, 0.84, -0.9529, -0.3945, 0.81369996, -0.84389997, 0.2647, 0.9098, -0.84739995, -0.2007, 1.0351, -0.4358, -0.36879998, 0.84, -0.9529, -0.3945, 0.9098, -0.84739995, -0.2007, 0.039, 0.61649996, -0.3288, 0.12979999, 0.5047, -0.7478, 0.4754, 0.5324, -0.2338, 0.4064, 0.6836, 0.0844, 0.4754, 0.5324, -0.2338, 0.5582, 0.7499, 0.2302, 0.12979999, 0.5047, -0.7478, 0.64669997, 0.4646, -0.6541, 0.4754, 0.5324, -0.2338, 0.64669997, 0.4646, -0.6541, 0.73969996, 0.5409, -0.5007, 0.4754, 0.5324, -0.2338, 0.12979999, 0.5047, -0.7478, 0.059, -0.1881, -1.0278, 0.5588, 0.0424, -0.7879, 0.5588, 0.0424, -0.7879, 0.059, -0.1881, -1.0278, 0.5119, -0.2728, -0.92539996, 0.79649997, 0.7048, -0.1073, 1.1075, 0.4069, -0.1301, 1.0234, 0.3689, 0.2075, 0.73969996, 0.5409, -0.5007, 1.1075, 0.4069, -0.1301, 0.79649997, 0.7048, -0.1073, 0.65209997, -0.5349, -0.77879995, 1.0351, -0.4358, -0.36879998, 0.73969996, 0.5409, -0.5007, -0.83089995, 0.0937, 0.6213, -0.1244, -0.7463, 0.654, -0.7683, -0.5901, 0.4231, -0.83089995, 0.0937, 0.6213, -0.2571, 0.020499999, 0.98249996, -0.1244, -0.7463, 0.654, 0.1068, -0.4348, 1.0222, -0.1244, -0.7463, 0.654, -0.2571, 0.020499999, 0.98249996, -0.7683, -0.5901, 0.4231, -0.1244, -0.7463, 0.654, -0.1847, -0.86439997, 0.4059, -0.9472, 0.2672, -0.0925, -0.83089995, 0.0937, 0.6213, -0.991, -0.122099996, 0.1792, 0.0689, 0.162, 1.0983, -0.2571, 0.020499999, 0.98249996, -0.4466, 0.34669998, 0.7449, -0.7062, 0.4145, 0.5796, -0.2571, 0.020499999, 0.98249996, -0.83089995, 0.0937, 0.6213, -0.8068, 0.55329996, 0.0369, -0.2543, 0.6785, 0.0030999999, -0.7062, 0.4145, 0.5796, -0.5124, -0.8351, -0.8343, -1.0769, -0.5786, -0.6732, -0.6814, -0.8544, -0.30679998, -0.6091, -0.24329999, -0.8861, -1.0769, -0.5786, -0.6732, -0.5124, -0.8351, -0.8343, -0.30699998, -0.9325, -0.4508, -0.6814, -0.8544, -0.30679998, -0.4403, -0.9546, 0.21669999, -0.5124, -0.8351, -0.8343, -0.30699998, -0.9325, -0.4508, -0.1033, -0.94629997, -0.9691, -0.38149998, 0.097399995, -0.7675, -1.1952, -0.23169999, -0.32299998, -0.6091, -0.24329999, -0.8861, -0.6091, -0.24329999, -0.8861, -0.5124, -0.8351, -0.8343, -0.27519998, -0.2676, -1.0099, -0.6091, -0.24329999, -0.8861, -0.27519998, -0.2676, -1.0099, -0.38149998, 0.097399995, -0.7675, -0.27519998, -0.2676, -1.0099, -0.5124, -0.8351, -0.8343, -0.1866, -0.315, -1.0749, -0.1866, -0.315, -1.0749, 0.059, -0.1881, -1.0278, -0.27519998, -0.2676, -1.0099, -0.9472, 0.2672, -0.0925, -0.991, -0.122099996, 0.1792, -1.1952, -0.23169999, -0.32299998, -0.38149998, 0.097399995, -0.7675, -0.2608, 0.49249998, -0.48909998, -0.4843, 0.5245, -0.2924, -0.8068, 0.55329996, 0.0369, 0.039, 0.61649996, -0.3288, -0.2543, 0.6785, 0.0030999999, -0.4843, 0.5245, -0.2924, 0.039, 0.61649996, -0.3288, -0.8068, 0.55329996, 0.0369, 0.0121, 0.4868, -0.79209995, -0.2608, 0.49249998, -0.48909998, -0.1564, 0.2692, -0.85789996, 0.91319996, -0.5031, 0.2926, 0.9098, -0.84739995, -0.2007, 0.81369996, -0.84389997, 0.2647, 0.91319996, -0.5031, 0.2926, 1.0351, -0.4358, -0.36879998, 0.9098, -0.84739995, -0.2007, -0.38149998, 0.097399995, -0.7675, -0.27519998, -0.2676, -1.0099, -0.1564, 0.2692, -0.85789996, -0.1564, 0.2692, -0.85789996, 0.059, -0.1881, -1.0278, 0.0121, 0.4868, -0.79209995, -0.2571, 0.020499999, 0.98249996, 0.0689, 0.162, 1.0983, 0.1068, -0.4348, 1.0222, 0.8131, -0.58849996, 0.9644, 0.6051, -0.7517, 0.9097, 0.1068, -0.4348, 1.0222, 0.2749, -0.78279996, 0.6717, -0.1244, -0.7463, 0.654, 0.6051, -0.7517, 0.9097, 0.6051, -0.7517, 0.9097, 0.8131, -0.58849996, 0.9644, 0.81369996, -0.84389997, 0.2647, 0.9284, -0.4741, 0.9159, 0.83199996, 0.1444, 0.9273, 0.9054, 0.2583, 0.7263, 0.91319996, -0.5031, 0.2926, 0.81369996, -0.84389997, 0.2647, 0.9284, -0.4741, 0.9159, -0.30699998, -0.9325, -0.4508, 0.44979998, -0.9144, -0.8556, -0.1033, -0.94629997, -0.9691, -0.30699998, -0.9325, -0.4508, 0.41349998, -0.927, -0.21149999, 0.44979998, -0.9144, -0.8556, 1.0234, 0.3689, 0.2075, 0.91319996, -0.5031, 0.2926, 0.9054, 0.2583, 0.7263, -0.0111, 0.5879, 0.3548, 0.6432, 0.3706, 0.8199, 0.2065, 0.189, 1.0411999, 0.4064, 0.6836, 0.0844, -0.0111, 0.5879, 0.3548, -0.2543, 0.6785, 0.0030999999, 0.4064, 0.6836, 0.0844, 0.221, 0.5634, 0.45999998, -0.0111, 0.5879, 0.3548, 0.221, 0.5634, 0.45999998, 0.4064, 0.6836, 0.0844, 0.5582, 0.7499, 0.2302, 0.9395, 0.4209, 0.60389996, 0.6432, 0.3706, 0.8199, 0.70229995, 0.6673, 0.3979, 0.9054, 0.2583, 0.7263, 0.83199996, 0.1444, 0.9273, 0.9395, 0.4209, 0.60389996, 0.9395, 0.4209, 0.60389996, 0.83199996, 0.1444, 0.9273, 0.6432, 0.3706, 0.8199, 0.79649997, 0.7048, -0.1073, 1.0234, 0.3689, 0.2075, 0.9395, 0.4209, 0.60389996, 1.0234, 0.3689, 0.2075, 0.9054, 0.2583, 0.7263, 0.9395, 0.4209, 0.60389996, 0.84, -0.9529, -0.3945, 0.41349998, -0.927, -0.21149999, 0.81369996, -0.84389997, 0.2647, 0.44979998, -0.9144, -0.8556, 0.65209997, -0.5349, -0.77879995, 0.5119, -0.2728, -0.92539996, 0.5119, -0.2728, -0.92539996, 0.65209997, -0.5349, -0.77879995, 0.5588, 0.0424, -0.7879, 0.84, -0.9529, -0.3945, 1.0351, -0.4358, -0.36879998, 0.65209997, -0.5349, -0.77879995, 1.0351, -0.4358, -0.36879998, 1.0234, 0.3689, 0.2075, 1.1078, 0.3462, -0.026099999, 1.0351, -0.4358, -0.36879998, 1.1078, 0.3462, -0.026099999, 1.1075, 0.4069, -0.1301, 0.4064, 0.6836, 0.0844, -0.2543, 0.6785, 0.0030999999, 0.039, 0.61649996, -0.3288, 0.039, 0.61649996, -0.3288, 0.4754, 0.5324, -0.2338, 0.4064, 0.6836, 0.0844, 0.4754, 0.5324, -0.2338, 0.79649997, 0.7048, -0.1073, 0.5582, 0.7499, 0.2302, 0.73969996, 0.5409, -0.5007, 0.79649997, 0.7048, -0.1073, 0.4754, 0.5324, -0.2338, 0.0121, 0.4868, -0.79209995, 0.059, -0.1881, -1.0278, 0.12979999, 0.5047, -0.7478, 0.12979999, 0.5047, -0.7478, 0.5588, 0.0424, -0.7879, 0.64669997, 0.4646, -0.6541, 0.64669997, 0.4646, -0.6541, 0.65209997, -0.5349, -0.77879995, 0.73969996, 0.5409, -0.5007, 1.1075, 0.4069, -0.1301, 1.1078, 0.3462, -0.026099999, 1.0234, 0.3689, 0.2075, 1.0351, -0.4358, -0.36879998, 1.1075, 0.4069, -0.1301, 0.73969996, 0.5409, -0.5007)
 
 [sub_resource type="GDScript" id="GDScript_4c4ue"]
-script/source = "extends Area3D
+script/source = "#extends Area3D
+
+#@export var audio_player: AudioStreamPlayer3D
+#@export var player_group: StringName = &\"player\"
+
+#var player_inside := false
+
+#func _ready() -> void:
+#	body_entered.connect(_on_body_entered)
+#	body_exited.connect(_on_body_exited)
+
+#func _on_body_entered(body: Node3D) -> void:
+#	if body.is_in_group(player_group):
+#		player_inside = true
+
+#func _on_body_exited(body: Node3D) -> void:
+#	if body.is_in_group(player_group):
+#		player_inside = false
+
+#func _unhandled_input(event: InputEvent) -> void:
+#	if player_inside and event.is_action_pressed(\"interact\"):
+#		if audio_player and not audio_player.playing:
+#			audio_player.play()
+extends Area3D
 
 @export var audio_player: AudioStreamPlayer3D
 @export var player_group: StringName = &\"player\"
@@ -372,10 +400,12 @@ script/source = "extends Area3D
 var player_inside := false
 
 func _ready() -> void:
+	print(\"Area ready. audio_player = \", audio_player, \" | monitoring = \", monitoring)
 	body_entered.connect(_on_body_entered)
 	body_exited.connect(_on_body_exited)
 
 func _on_body_entered(body: Node3D) -> void:
+	print(\"Body entered: \", body.name, \" | in group: \", body.is_in_group(player_group))
 	if body.is_in_group(player_group):
 		player_inside = true
 
@@ -383,14 +413,24 @@ func _on_body_exited(body: Node3D) -> void:
 	if body.is_in_group(player_group):
 		player_inside = false
 
+#func _unhandled_input(event: InputEvent) -> void:
+#	if event.is_action_pressed(\"interact\"):
+#		print(\"Interact pressed | player_inside = \", player_inside)
+#		if player_inside and audio_player:
+#			audio_player.play()
 func _unhandled_input(event: InputEvent) -> void:
-	if player_inside and event.is_action_pressed(\"interact\"):
-		if audio_player and not audio_player.playing:
+	if event.is_action_pressed(\"interact\"):
+		print(\"Interact pressed | player_inside = \", player_inside)
+		print(\"audio_player = \", audio_player)
+		if audio_player:
+			print(\"stream = \", audio_player.stream, \" | volume_db = \", audio_player.volume_db, \" | bus = \", audio_player.bus)
+		if player_inside and audio_player:
 			audio_player.play()
+			print(\"play() called | playing = \", audio_player.playing)
 "
 
 [sub_resource type="CylinderShape3D" id="CylinderShape3D_bjcjn"]
-radius = 0.64697266
+radius = 0.5864258
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_gv1da"]
 size = Vector3(10.982117, 18.376654, 1.3933105)
@@ -409,12 +449,15 @@ anchor_top = 0.91700006
 anchor_right = 0.50200003
 anchor_bottom = 0.91700006
 offset_left = -152.30402
-offset_top = -27.216064
+offset_top = -64.216064
 offset_right = 151.69598
 offset_bottom = 27.783936
 bbcode_enabled = true
 text = "[color=black][b][center]Press W,A,S,D or Arrow Keys to move [/center]
-[center]Press R to reset to beginning[/center]"
+[center]Press R to reset to beginning[/center]
+[center]Press E to Interact[/center]
+[center]Press P to Quit[/center]"
+fit_content = true
 horizontal_alignment = 1
 vertical_alignment = 1
 
@@ -433,6 +476,7 @@ shape = SubResource("BoxShape3D_baofl")
 
 [node name="CharacterBody3D" type="CharacterBody3D" parent="." unique_id=1422818334]
 transform = Transform3D(-1.4999999, 0, -1.3113416e-07, 0, 1.5, 0, 1.3113416e-07, 0, -1.4999999, 2.0079107, 1.6775622, 1.5319022)
+visible = false
 
 [node name="MeshInstance3D" type="MeshInstance3D" parent="CharacterBody3D" unique_id=906436366]
 visible = false
@@ -446,6 +490,7 @@ environment = SubResource("Environment_bjcjn")
 
 [node name="Player_Cam" type="Camera3D" parent="." unique_id=712034488]
 transform = Transform3D(-0.99827635, 0.021625755, -0.054558787, 0.045100622, 0.87753665, -0.47738388, 0.037553556, -0.4790216, -0.87699944, -0.05348587, 2.6696777, 36.346394)
+visible = false
 cull_mask = 1047553
 fov = 83.15007
 script = ExtResource("1_vtx4m")
@@ -464,6 +509,7 @@ shape = SubResource("BoxShape3D_53ymn")
 
 [node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=1723107564]
 transform = Transform3D(0.22955865, -0.50861466, 0.8298278, -0.9732947, -0.11996043, 0.19572087, 0, -0.85259634, -0.52256984, 0, 10.853449, 0.6155846)
+visible = false
 light_color = Color(0.7067903, 0.72702336, 0.764347, 1)
 light_energy = 2.27
 light_indirect_energy = 0.81
@@ -1007,6 +1053,8 @@ shape = SubResource("BoxShape3D_ucpcr")
 
 [node name="Player" parent="." unique_id=1082028887 groups=["player"] instance=ExtResource("5_3i46s")]
 transform = Transform3D(0.25, 0, 0, 0, 0.25, 0, 0, 0, 0.25, 2.3435955, 0.7467921, 36.813873)
+
+[node name="CharacterBody3D" parent="Player" index="0" unique_id=1234958465 groups=["player"]]
 
 [node name="Bird_Boss_TEXT" parent="." unique_id=1546241203 node_paths=PackedStringArray("monologue", "bird_trigger") instance=ExtResource("14_7tbbv")]
 transform = Transform3D(-0.21588406, 0, -0.5598161, 0, 0.6, 0, 0.5598161, 0, -0.21588406, 10.95466, 20.00622, -20.873295)
@@ -1569,147 +1617,10 @@ mesh = SubResource("ArrayMesh_0vwdp")
 [node name="CollisionShape3D" type="CollisionShape3D" parent="RockTEXT10/Sphere21/StaticBody3D" unique_id=1568766957]
 shape = SubResource("ConcavePolygonShape3D_sd8op")
 
-[node name="AudioStreamPlayer3D2" type="AudioStreamPlayer3D" parent="." unique_id=1478347786]
-transform = Transform3D(0.505, 0, 0, 0, 0.505, 0, 0, 0, 0.357, -13.610731, 0, 20.2023)
-stream = ExtResource("20_6ug2f")
-unit_size = 0.4
-autoplay = true
-max_distance = 61.13
-bus = &"Cat"
-parameters/looping = true
-
-[node name="SpotLight3D" type="SpotLight3D" parent="AudioStreamPlayer3D2" unique_id=1466465288]
-transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 0, 10.150358, 0)
-light_color = Color(0, 1, 1, 1)
-light_energy = 8.302
-light_indirect_energy = 10.222
-light_volumetric_fog_energy = 16.0
-spot_range = 10.385072
-spot_angle = 9.367826
-
-[node name="AreaLight3D" type="AreaLight3D" parent="AudioStreamPlayer3D2" unique_id=426560261]
-transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0, 0)
-light_color = Color(0, 1, 1, 1)
-light_energy = 16.0
-light_indirect_energy = 0.0
-light_volumetric_fog_energy = 5.0
-
-[node name="spot" parent="AudioStreamPlayer3D2" unique_id=1239564917 instance=ExtResource("21_oqbdu")]
-transform = Transform3D(0.5, 0, 0, 0, 0.5, 0, 0, 0, 0.5, 0, 0, 0)
-
-[node name="AudioStreamPlayer3D3" type="AudioStreamPlayer3D" parent="." unique_id=960205182]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8.1484375, 0, 40.832184)
-stream = ExtResource("4_vtx4m")
-unit_size = 0.4
-max_db = 2.5
-autoplay = true
-max_distance = 61.13
-bus = &"Snake"
-parameters/looping = true
-
-[node name="SpotLight3D" type="SpotLight3D" parent="AudioStreamPlayer3D3" unique_id=81550304]
-transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 0, 10.150358, 0)
-light_color = Color(0, 1, 1, 1)
-light_energy = 8.302
-light_indirect_energy = 10.222
-light_volumetric_fog_energy = 16.0
-spot_range = 10.385072
-spot_angle = 9.867093
-
-[node name="AreaLight3D" type="AreaLight3D" parent="AudioStreamPlayer3D3" unique_id=1698733312]
-transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0, 0)
-light_color = Color(0, 1, 1, 1)
-light_energy = 16.0
-light_volumetric_fog_energy = 5.0
-
-[node name="spot" parent="AudioStreamPlayer3D3" unique_id=1633256576 instance=ExtResource("21_oqbdu")]
-transform = Transform3D(0.5, 0, 0, 0, 0.5, 0, 0, 0, 0.5, 0, 0, 0)
-
-[node name="AudioStreamPlayer3D6" type="AudioStreamPlayer3D" parent="." unique_id=1212988589]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.9173632, 0, 36.70228)
-stream = ExtResource("22_bsyld")
-unit_size = 0.4
-autoplay = true
-max_distance = 61.13
-bus = &"God"
-parameters/looping = true
-
-[node name="SpotLight3D" type="SpotLight3D" parent="AudioStreamPlayer3D6" unique_id=871934083]
-transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 0, 10.150358, 0)
-light_color = Color(1, 1, 0, 1)
-light_energy = 8.302
-light_indirect_energy = 10.222
-light_volumetric_fog_energy = 16.0
-spot_range = 10.385072
-spot_angle = 9.867093
-
-[node name="AreaLight3D" type="AreaLight3D" parent="AudioStreamPlayer3D6" unique_id=1865248815]
-transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0, 0)
-light_color = Color(1, 1, 0, 1)
-light_energy = 16.0
-light_volumetric_fog_energy = 5.0
-
-[node name="spotyellow" parent="AudioStreamPlayer3D6" unique_id=1694012294 instance=ExtResource("23_2aoq0")]
-transform = Transform3D(0.5, 0, 0, 0, 0.5, 0, 0, 0, 0.5, 0, 0, 0)
-
-[node name="AudioStreamPlayer3D4" type="AudioStreamPlayer3D" parent="." unique_id=26571025]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.4851522, 0, -24.998163)
-stream = ExtResource("16_k348x")
-unit_size = 0.4
-autoplay = true
-max_distance = 61.13
-bus = &"Bird"
-parameters/looping = true
-
-[node name="SpotLight3D" type="SpotLight3D" parent="AudioStreamPlayer3D4" unique_id=1615989063]
-transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 0, 10.150358, 0)
-light_color = Color(0, 1, 1, 1)
-light_energy = 8.302
-light_indirect_energy = 10.222
-light_volumetric_fog_energy = 16.0
-spot_range = 10.385072
-spot_angle = 10.619315
-
-[node name="AreaLight3D" type="AreaLight3D" parent="AudioStreamPlayer3D4" unique_id=1878714713]
-transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0, 0)
-light_color = Color(0, 1, 1, 1)
-light_energy = 16.0
-light_volumetric_fog_energy = 5.0
-
-[node name="spot" parent="AudioStreamPlayer3D4" unique_id=582606527 instance=ExtResource("21_oqbdu")]
-transform = Transform3D(0.5, 0, 0, 0, 0.5, 0, 0, 0, 0.5, 0, 0, 0)
-
-[node name="AudioStreamPlayer3D5" type="AudioStreamPlayer3D" parent="." unique_id=646704677]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.8826103, 0, -62.011574)
-stream = ExtResource("9_2v66h")
-volume_db = 8.0
-unit_size = 0.4
-autoplay = true
-max_distance = 61.13
-bus = &"Rat"
-parameters/looping = true
-
-[node name="SpotLight3D" type="SpotLight3D" parent="AudioStreamPlayer3D5" unique_id=410815745]
-transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 0, 10.150358, 0)
-light_color = Color(0, 1, 1, 1)
-light_energy = 8.302
-light_indirect_energy = 10.222
-light_volumetric_fog_energy = 16.0
-spot_range = 10.385072
-spot_angle = 9.354174
-
-[node name="AreaLight3D" type="AreaLight3D" parent="AudioStreamPlayer3D5" unique_id=1728328741]
-transform = Transform3D(1, 0, 0, 0, -4.371139e-08, -1, 0, 1, -4.371139e-08, 0, 0, 0)
-light_color = Color(0, 1, 1, 1)
-light_energy = 16.0
-light_volumetric_fog_energy = 5.0
-
-[node name="spot" parent="AudioStreamPlayer3D5" unique_id=1360129510 instance=ExtResource("21_oqbdu")]
-transform = Transform3D(0.5, 0, 0, 0, 0.5, 0, 0, 0, 0.5, 0, 0, 0)
-
-[node name="God Sound" type="Area3D" parent="." unique_id=860624162]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.8790436, 0, 24.45766)
+[node name="God Sound" type="Area3D" parent="." unique_id=860624162 node_paths=PackedStringArray("audio_player")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.3343813, 0, 36.702)
 script = SubResource("GDScript_4c4ue")
+audio_player = NodePath("AudioStreamPlayer3D")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="God Sound" unique_id=1682005580]
 shape = SubResource("CylinderShape3D_bjcjn")
@@ -1719,6 +1630,67 @@ stream = ExtResource("22_bsyld")
 bus = &"God"
 
 [node name="spotyellow" parent="God Sound" unique_id=752272453 instance=ExtResource("23_2aoq0")]
+transform = Transform3D(0.5, 0, 0, 0, 0.5, 0, 0, 0, 0.5, 0.5826187, 0, 0)
+
+[node name="Snake Sound" type="Area3D" parent="." unique_id=1310442184 node_paths=PackedStringArray("audio_player")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8.148, 0, 40.832)
+script = SubResource("GDScript_4c4ue")
+audio_player = NodePath("AudioStreamPlayer3D")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Snake Sound" unique_id=1004082433]
+shape = SubResource("CylinderShape3D_bjcjn")
+
+[node name="AudioStreamPlayer3D" type="AudioStreamPlayer3D" parent="Snake Sound" unique_id=772575985]
+stream = ExtResource("4_vtx4m")
+bus = &"Snake"
+
+[node name="spot" parent="Snake Sound" unique_id=449233291 instance=ExtResource("21_oqbdu")]
+transform = Transform3D(0.5, 0, 0, 0, 0.5, 0, 0, 0, 0.5, 0, 0, 0)
+
+[node name="Cat Sound" type="Area3D" parent="." unique_id=2110605483 node_paths=PackedStringArray("audio_player")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -13.611, 0, 20.202)
+script = SubResource("GDScript_4c4ue")
+audio_player = NodePath("AudioStreamPlayer3D")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Cat Sound" unique_id=1927692473]
+shape = SubResource("CylinderShape3D_bjcjn")
+
+[node name="AudioStreamPlayer3D" type="AudioStreamPlayer3D" parent="Cat Sound" unique_id=1474796110]
+stream = ExtResource("20_6ug2f")
+bus = &"Cat"
+
+[node name="spot" parent="Cat Sound" unique_id=1602074028 instance=ExtResource("21_oqbdu")]
+transform = Transform3D(0.5, 0, 0, 0, 0.5, 0, 0, 0, 0.5, 0, 0, 0)
+
+[node name="Bird Sound" type="Area3D" parent="." unique_id=769765479 node_paths=PackedStringArray("audio_player")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.485, 0, -24.998)
+script = SubResource("GDScript_4c4ue")
+audio_player = NodePath("AudioStreamPlayer3D")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Bird Sound" unique_id=171734040]
+shape = SubResource("CylinderShape3D_bjcjn")
+
+[node name="AudioStreamPlayer3D" type="AudioStreamPlayer3D" parent="Bird Sound" unique_id=1419050247]
+stream = ExtResource("16_k348x")
+bus = &"Bird"
+
+[node name="spot" parent="Bird Sound" unique_id=1737959792 instance=ExtResource("21_oqbdu")]
+transform = Transform3D(0.5, 0, 0, 0, 0.5, 0, 0, 0, 0.5, 0, 0, 0)
+
+[node name="Rat Sound" type="Area3D" parent="." unique_id=2056112424 node_paths=PackedStringArray("audio_player")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.883, 0, -62.012)
+script = SubResource("GDScript_4c4ue")
+audio_player = NodePath("AudioStreamPlayer3D")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Rat Sound" unique_id=526738069]
+shape = SubResource("CylinderShape3D_bjcjn")
+
+[node name="AudioStreamPlayer3D" type="AudioStreamPlayer3D" parent="Rat Sound" unique_id=1606054828]
+stream = ExtResource("9_2v66h")
+bus = &"Rat"
+
+[node name="spot" parent="Rat Sound" unique_id=1767442948 instance=ExtResource("21_oqbdu")]
+transform = Transform3D(0.5, 0, 0, 0, 0.5, 0, 0, 0, 0.5, 0, 0, 0)
 
 [node name="End Point" type="Node3D" parent="." unique_id=1835263089 node_paths=PackedStringArray("ending")]
 script = ExtResource("27_yw3c7")
@@ -1743,6 +1715,7 @@ mesh = SubResource("PlaneMesh_c26e7")
 [editable path="Giant Snake_TEXT"]
 [editable path="rat_boss_reto_w_texture"]
 [editable path="Cat Unwrap TEXT"]
+[editable path="Player"]
 [editable path="Bird_Boss_TEXT"]
 [editable path="RockTEXT"]
 [editable path="RockTEXT2"]
