@@ -677,169 +677,169 @@ shape = SubResource("BoxShape3D_nu3l4")
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.2403712, 7.994632, -56.290844)
 light_color = Color(0, 1, 1, 1)
 light_energy = 5.573
-light_volumetric_fog_energy = 16.0
+light_volumetric_fog_energy = 10.0
 
 [node name="Rat eye 2" type="AreaLight3D" parent="." unique_id=6804483]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.2403712, 7.994632, -56.290844)
 light_color = Color(0, 1, 1, 1)
 light_energy = 5.573
-light_volumetric_fog_energy = 16.0
+light_volumetric_fog_energy = 10.0
 
 [node name="Rat eye 3" type="AreaLight3D" parent="." unique_id=1595642417]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3.2403712, 7.994632, -56.290844)
 light_color = Color(0, 1, 1, 1)
 light_energy = 5.573
-light_volumetric_fog_energy = 16.0
+light_volumetric_fog_energy = 10.0
 
 [node name="Rat eye 4" type="AreaLight3D" parent="." unique_id=1271178747]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.0950122, 7.734643, -57.621025)
 light_color = Color(0, 1, 1, 1)
 light_energy = 5.573
-light_volumetric_fog_energy = 16.0
+light_volumetric_fog_energy = 10.0
 
 [node name="Rat eye 5" type="AreaLight3D" parent="." unique_id=653988457]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.0950122, 7.734643, -57.621025)
 light_color = Color(0, 1, 1, 1)
 light_energy = 5.573
-light_volumetric_fog_energy = 16.0
+light_volumetric_fog_energy = 10.0
 
 [node name="Rat eye 6" type="AreaLight3D" parent="." unique_id=1177099610]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.0950122, 7.734643, -57.621025)
 light_color = Color(0, 1, 1, 1)
 light_energy = 5.573
-light_volumetric_fog_energy = 16.0
+light_volumetric_fog_energy = 10.0
 
 [node name="Rat eye 7" type="AreaLight3D" parent="." unique_id=1826576995]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.8475113, 7.424589, -54.324265)
 light_color = Color(0, 1, 1, 1)
 light_energy = 5.573
-light_volumetric_fog_energy = 16.0
+light_volumetric_fog_energy = 10.0
 
 [node name="Rat eye 8" type="AreaLight3D" parent="." unique_id=2097349872]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.8475113, 7.424589, -54.324265)
 light_color = Color(0, 1, 1, 1)
 light_energy = 5.573
-light_volumetric_fog_energy = 16.0
+light_volumetric_fog_energy = 10.0
 
 [node name="Rat eye 9" type="AreaLight3D" parent="." unique_id=821637548]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.8475113, 7.424589, -54.324265)
 light_color = Color(0, 1, 1, 1)
 light_energy = 5.573
-light_volumetric_fog_energy = 16.0
+light_volumetric_fog_energy = 10.0
 
 [node name="Bird Eye" type="AreaLight3D" parent="." unique_id=1827923053]
 transform = Transform3D(0.059997953, -0.9389436, 0.3387996, 0.16372982, 0.3440711, 0.9245581, -0.98467904, 0, 0.17437662, 11.75552, 15.158307, -19.78414)
 light_color = Color(0, 1, 1, 1)
 light_energy = 5.573
-light_volumetric_fog_energy = 16.0
+light_volumetric_fog_energy = 10.0
 
 [node name="Bird Eye2" type="AreaLight3D" parent="." unique_id=1312546444]
 transform = Transform3D(0.059997953, -0.9389436, 0.3387996, 0.16372982, 0.3440711, 0.9245581, -0.98467904, 0, 0.17437662, 11.75552, 15.158307, -19.78414)
 light_color = Color(0, 1, 1, 1)
 light_energy = 5.573
-light_volumetric_fog_energy = 16.0
+light_volumetric_fog_energy = 10.0
 
 [node name="Bird Eye3" type="AreaLight3D" parent="." unique_id=1506119937]
 transform = Transform3D(0.059997953, -0.9389436, 0.3387996, 0.16372982, 0.3440711, 0.9245581, -0.98467904, 0, 0.17437662, 11.75552, 15.158307, -19.78414)
 light_color = Color(0, 1, 1, 1)
 light_energy = 5.573
-light_volumetric_fog_energy = 16.0
+light_volumetric_fog_energy = 10.0
 
 [node name="Bird Eye4" type="AreaLight3D" parent="." unique_id=394424420]
 transform = Transform3D(0.06450113, -0.9290734, 0.3642284, 0.16200867, 0.36989555, 0.9148391, -0.98467904, 3.7832533e-09, 0.17437662, 12.488899, 15.533463, -22.361435)
 light_color = Color(0, 1, 1, 1)
 light_energy = 5.573
-light_volumetric_fog_energy = 16.0
+light_volumetric_fog_energy = 10.0
 
 [node name="Bird Eye5" type="AreaLight3D" parent="." unique_id=1853257468]
 transform = Transform3D(0.06450113, -0.9290734, 0.3642284, 0.16200867, 0.36989555, 0.9148391, -0.98467904, 3.7832533e-09, 0.17437662, 12.488899, 15.533463, -22.361435)
 light_color = Color(0, 1, 1, 1)
 light_energy = 5.573
-light_volumetric_fog_energy = 16.0
+light_volumetric_fog_energy = 10.0
 
 [node name="Bird Eye6" type="AreaLight3D" parent="." unique_id=45746969]
 transform = Transform3D(0.06450113, -0.9290734, 0.3642284, 0.16200867, 0.36989555, 0.9148391, -0.98467904, 3.7832533e-09, 0.17437662, 12.488899, 15.533463, -22.361435)
 light_color = Color(0, 1, 1, 1)
 light_energy = 5.573
-light_volumetric_fog_energy = 16.0
+light_volumetric_fog_energy = 10.0
 
 [node name="Bird Eye7" type="AreaLight3D" parent="." unique_id=336403170]
 transform = Transform3D(0.10495838, -0.79856676, 0.59268445, 0.13925137, 0.60190624, 0.78633195, -0.98467904, -7.5665065e-09, 0.17437662, 12.256387, 11.94525, -20.936867)
 light_color = Color(0, 1, 1, 1)
 light_energy = 5.573
-light_volumetric_fog_energy = 16.0
+light_volumetric_fog_energy = 10.0
 
 [node name="Bird Eye8" type="AreaLight3D" parent="." unique_id=623742260]
 transform = Transform3D(0.10495838, -0.79856676, 0.59268445, 0.13925137, 0.60190624, 0.78633195, -0.98467904, -7.5665065e-09, 0.17437662, 12.256387, 11.94525, -20.936867)
 light_color = Color(0, 1, 1, 1)
 light_energy = 5.573
-light_volumetric_fog_energy = 16.0
+light_volumetric_fog_energy = 10.0
 
 [node name="Bird Eye9" type="AreaLight3D" parent="." unique_id=1638846352]
 transform = Transform3D(0.10495838, -0.79856676, 0.59268445, 0.13925137, 0.60190624, 0.78633195, -0.98467904, -7.5665065e-09, 0.17437662, 12.256387, 11.94525, -20.936867)
 light_color = Color(0, 1, 1, 1)
 light_energy = 5.573
-light_volumetric_fog_energy = 16.0
+light_volumetric_fog_energy = 10.0
 
 [node name="Cat Eye" type="AreaLight3D" parent="." unique_id=1736490195]
 transform = Transform3D(0.36880133, 0, -0.92950827, 0, 1, 0, 0.92950827, 0, 0.36880133, -18.39443, 5.4827394, 19.117933)
 light_color = Color(0, 1, 1, 1)
 light_energy = 4.938
-light_volumetric_fog_energy = 6.54
+light_volumetric_fog_energy = 4.0
 light_size = 0.149
 
 [node name="Cat Eye2" type="AreaLight3D" parent="." unique_id=282942464]
 transform = Transform3D(0.36880133, 0, -0.92950827, 0, 1, 0, 0.92950827, 0, 0.36880133, -18.39443, 5.4827394, 19.117933)
 light_color = Color(0, 1, 1, 1)
 light_energy = 4.938
-light_volumetric_fog_energy = 6.54
+light_volumetric_fog_energy = 4.0
 light_size = 0.149
 
 [node name="Cat Eye3" type="AreaLight3D" parent="." unique_id=1670626876]
 transform = Transform3D(0.36880133, 0, -0.92950827, 0, 1, 0, 0.92950827, 0, 0.36880133, -18.39443, 5.4827394, 19.117933)
 light_color = Color(0, 1, 1, 1)
 light_energy = 4.938
-light_volumetric_fog_energy = 6.54
+light_volumetric_fog_energy = 4.0
 light_size = 0.149
 
 [node name="Cat Eye4" type="AreaLight3D" parent="." unique_id=2039431112]
 transform = Transform3D(0.22056025, 0, -0.9753734, 0, 1, 0, 0.9753734, 0, 0.22056025, -18.254116, 5.278638, 21.072668)
 light_color = Color(0, 1, 1, 1)
 light_energy = 5.7
-light_volumetric_fog_energy = 7.682
+light_volumetric_fog_energy = 4.0
 light_size = 0.17
 
 [node name="Cat Eye5" type="AreaLight3D" parent="." unique_id=348139099]
 transform = Transform3D(0.22056025, 0, -0.9753734, 0, 1, 0, 0.9753734, 0, 0.22056025, -18.254116, 5.278638, 21.072668)
 light_color = Color(0, 1, 1, 1)
 light_energy = 5.7
-light_volumetric_fog_energy = 7.682
+light_volumetric_fog_energy = 4.0
 light_size = 0.17
 
 [node name="Cat Eye6" type="AreaLight3D" parent="." unique_id=1601844890]
 transform = Transform3D(0.22056025, 0, -0.9753734, 0, 1, 0, 0.9753734, 0, 0.22056025, -18.254116, 5.278638, 21.072668)
 light_color = Color(0, 1, 1, 1)
 light_energy = 5.7
-light_volumetric_fog_energy = 7.682
+light_volumetric_fog_energy = 4.0
 light_size = 0.17
 
 [node name="Cat Eye7" type="AreaLight3D" parent="." unique_id=1634240876]
 transform = Transform3D(-0.09010017, 0, -0.9959327, 0, 1, 0, 0.9959327, 0, -0.09010017, -19.379164, 3.3305793, 20.123943)
 light_color = Color(0, 1, 1, 1)
 light_energy = 2.208
-light_volumetric_fog_energy = 16.0
+light_volumetric_fog_energy = 4.0
 
 [node name="Cat Eye8" type="AreaLight3D" parent="." unique_id=1158825568]
 transform = Transform3D(-0.09010017, 0, -0.9959327, 0, 1, 0, 0.9959327, 0, -0.09010017, -19.379164, 3.3305793, 20.123943)
 light_color = Color(0, 1, 1, 1)
 light_energy = 2.208
-light_volumetric_fog_energy = 16.0
+light_volumetric_fog_energy = 4.0
 
 [node name="Cat Eye9" type="AreaLight3D" parent="." unique_id=215826522]
 transform = Transform3D(-0.09010017, 0, -0.9959327, 0, 1, 0, 0.9959327, 0, -0.09010017, -19.379164, 3.3305793, 20.123943)
 light_color = Color(0, 1, 1, 1)
 light_energy = 2.208
-light_volumetric_fog_energy = 16.0
+light_volumetric_fog_energy = 4.0
 
 [node name="Canyon_Ambiance" type="AudioStreamPlayer" parent="." unique_id=1578871001]
 stream = ExtResource("7_ybiyl")
@@ -1630,7 +1630,7 @@ stream = ExtResource("22_bsyld")
 bus = &"God"
 
 [node name="spotyellow" parent="God Sound" unique_id=752272453 instance=ExtResource("23_2aoq0")]
-transform = Transform3D(0.5, 0, 0, 0, 0.5, 0, 0, 0, 0.5, 0.5826187, 0, 0)
+transform = Transform3D(0.5, 0, 0, 0, 0.5, 0, 0, 0, 0.5, 0, 0, 0)
 
 [node name="Snake Sound" type="Area3D" parent="." unique_id=1310442184 node_paths=PackedStringArray("audio_player")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -8.148, 0, 40.832)
