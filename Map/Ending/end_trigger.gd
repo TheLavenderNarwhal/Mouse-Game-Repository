@@ -1,22 +1,24 @@
-extends Node3D
-@export var ending: Area3D
+extends Area3D
+
+@export var player_group: StringName = &"player"
+
+var player_inside := false
 
 func _ready() -> void:
-	print("help")
-	ending.area_entered.connect(_on_area_entered)
-	print("please")
+	body_entered.connect(_on_body_entered)
+	body_exited.connect(_on_body_exited)
 
-func _on_area_entered(area):
-	print("ahhhh")
-	print(area)
-	get_tree().change_scene_to_file("res://main_menu_end.tscn")
+func _on_body_entered(body: Node3D) -> void:
+	print("Body entered: ", body.name, " | in group: ", body.is_in_group(player_group))
+	if body.is_in_group(player_group):
+		player_inside = true
 
-func _on_end_trigger_area_entered(area: Area3D) -> void:
-	print("ahhhh")
-	print(area)
-	get_tree().change_scene_to_file("res://main_menu_end.tscn")
+func _on_body_exited(body: Node3D) -> void:
+	if body.is_in_group(player_group):
+		player_inside = false
 
-func _physics_process(delta: float) -> void:
-	print(global_position)
-	if global_position.z < 0: 
-		get_tree().change_scene_to_file("res://main_menu_end.tscn")
+func _unhandled_input(event: InputEvent) -> void:
+	if event.is_action_pressed("interact"):
+		print("Interact pressed | player_inside = ", player_inside)
+		if player_inside:
+			get_tree().change_scene_to_file("res://main_menu_end.tscn")
