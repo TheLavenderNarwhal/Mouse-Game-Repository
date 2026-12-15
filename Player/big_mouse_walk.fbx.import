@@ -13,7 +13,7 @@ dest_files=["res://.godot/imported/big_mouse_walk.fbx-d0dd7a959339aec4001161fb7e
 
 [params]
 
-nodes/root_type=""
+nodes/root_type="CharacterBody3D"
 nodes/root_name=""
 nodes/root_script=null
 mesh_library/use_node_names_as_mesh_names=false
